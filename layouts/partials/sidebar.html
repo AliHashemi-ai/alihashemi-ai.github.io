@@ -24,18 +24,9 @@
 
   {{ with .Site.Params.cvFile }}<a class="btn sidebar-cv" href="{{ . | relURL }}" target="_blank">{{ partial "icon.html" "download" }} Download CV</a>{{ end }}
 
-  <div class="sidebar-stats" data-sc-in>
-    <div class="stat">
-      <div class="stat-num">{{ len .Site.Data.publications }}</div>
-      <div class="stat-label">Publications</div>
-    </div>
-    <div class="stat">
-      <div class="stat-num">{{ len .Site.Data.talks }}</div>
-      <div class="stat-label">Talks</div>
-    </div>
-    <div class="stat">
-      <div class="stat-num">Ph.D.</div>
-      <div class="stat-label">TU Berlin</div>
-    </div>
-  </div>
+  <ul class="sidebar-proof" data-sc-in aria-label="Highlights">
+    {{ range .Site.Data.highlights.proof }}
+    <li><span class="proof-value">{{ .value }}</span><span class="proof-label">{{ .label }}</span></li>
+    {{ end }}
+  </ul>
 </aside>

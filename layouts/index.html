@@ -1,5 +1,19 @@
 {{ define "main" }}
 
+<section class="hero" data-sc-in>
+  <p class="eyebrow">What I do</p>
+  <h2 class="hero-title">I make LLMs measurable, smaller and ready to ship.</h2>
+  <div class="focus-grid" data-sc-stagger="60">
+    {{ range $i, $f := .Site.Data.highlights.focus }}
+    <div class="focus-card">
+      <span class="focus-num">0{{ add $i 1 }}</span>
+      <h3 class="focus-title">{{ $f.title }}</h3>
+      <p class="focus-text">{{ $f.text }}</p>
+    </div>
+    {{ end }}
+  </div>
+</section>
+
 <div data-sc-in>
   <p class="eyebrow">About</p>
   <p class="bio">
