@@ -21,9 +21,9 @@
   org: "Multiverse Computing"
   period: "2026"
   metric: "Open-weight 60B · Apache 2.0"
-  description: "Contributed SFT and instruction tuning to HyperNova 60B 2605, an open-weight, instruction-tuned model with native tool calling, developed by Multiverse Computing."
-  tags: ["SFT", "Post-training", "HyperNova"]
-  image: "images/projects/llm-compression.webp"
+  description: "Collaborated on model compression and distillation for HyperNova 60B 2605, an open-weight model with native tool calling, developed by Multiverse Computing."
+  tags: ["Compression", "Distillation", "HyperNova"]
+  image: "images/projects/model-collab-cover.webp"
   links:
     - label: "Model"
       url: "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605"
@@ -31,9 +31,9 @@
 - title: "Pulsar 16B"
   org: "Multiverse Computing"
   metric: "Open-weight 16B · Apache 2.0"
-  description: "Pulsar 16B is an open-weight 16.15B hybrid Mamba2-Transformer mixture-of-experts model with tool calling and hybrid reasoning, developed by Multiverse Computing and based on nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16. Its public model card states that supervised fine-tuning was applied after compression."
-  tags: ["Pulsar", "SFT", "Post-training"]
-  image: "images/projects/llm-compression.webp"
+  description: "Collaborated on model compression and distillation for Pulsar 16B, an open-weight 16.15B hybrid Mamba2-Transformer mixture-of-experts model with tool calling and hybrid reasoning, developed by Multiverse Computing."
+  tags: ["Compression", "Distillation", "Pulsar"]
+  image: "images/projects/model-collab-cover.webp"
   links:
     - label: "Model"
       url: "https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16"

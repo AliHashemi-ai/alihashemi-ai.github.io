@@ -165,8 +165,12 @@
   details: ""
   year: 2022
   type: "thesis"
+  url: "https://doi.org/10.14279/depositonce-18490"
   image: "images/papers/thesis2022.webp"
   takeaway: "Hierarchical Bayesian learning methods for neuroimaging source localization, completed with Distinction (summa cum laude)."
+  links:
+    - label: "Thesis"
+      url: "https://doi.org/10.14279/depositonce-18490"
 
 - title: "Efficient hierarchical Bayesian inference for spatio-temporal regression models in neuroimaging"
   authors: "<strong>A. Hashemi</strong>, Y. Gao, C. Cai, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
