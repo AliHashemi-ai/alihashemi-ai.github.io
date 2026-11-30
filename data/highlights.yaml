@@ -1,17 +1,18 @@
 # Recruiter-facing highlights. Every fact here comes from the CV (cv/1pageCV.tex).
+# Keep each focus line to about 14 words so the cards can be scanned in seconds.
 proof:
   - value: "80%"
-    label: "smaller foundation model with only 1% accuracy loss"
+    label: "smaller foundation model, with only 1% accuracy loss"
   - value: "10+"
-    label: "papers incl. NeurIPS and IEEE TMI"
+    label: "papers, including NeurIPS and IEEE TMI"
   - value: "Ph.D."
     label: "TU Berlin, summa cum laude"
 focus:
   - title: "Frontier model evaluation"
-    text: "Benchmark design, LLM-as-judge, automated graders and release gates, incl. legal and multilingual evals."
+    text: "Lead benchmarks and release gates, catching scoring errors before they pass as regressions."
   - title: "Agentic AI coding"
-    text: "Multi-agent workflows for planning, implementation, review and audit, with quality gates for AI-written code."
+    text: "Design and lead multi-agent workflows, with quality gates for AI-written code."
   - title: "Post-training and distillation"
-    text: "SFT, RLHF, DPO, GRPO, multi-teacher distillation, model merging and quantization-aware healing."
+    text: "SFT, RLHF, DPO, GRPO. Collaborated on compression and distillation for HyperNova and Pulsar."
   - title: "Distributed training at scale"
-    text: "Continued pretraining of large mixture-of-experts LLMs with multi-node parallelism on H200 and B300 clusters."
+    text: "Continued pretraining of large mixture-of-experts LLMs, multi-node on H200 and B300 clusters."

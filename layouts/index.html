@@ -1,17 +1,16 @@
 {{ define "main" }}
 
-<section class="hero" data-sc-in>
+<section class="hero" aria-labelledby="hero-title" data-sc-in>
   <p class="eyebrow">What I do</p>
-  <h2 class="hero-title">I make LLMs measurable, smaller and ready to ship.</h2>
-  <div class="focus-grid" data-sc-stagger="60">
-    {{ range $i, $f := .Site.Data.highlights.focus }}
-    <div class="focus-card">
-      <span class="focus-num">0{{ add $i 1 }}</span>
-      <h3 class="focus-title">{{ $f.title }}</h3>
-      <p class="focus-text">{{ $f.text }}</p>
-    </div>
+  <h2 class="hero-title" id="hero-title">I make LLMs <span class="hero-mark">measurable</span>, <span class="hero-mark">smaller</span> and <span class="hero-mark">ready to ship</span>.</h2>
+  <ul class="focus-grid" data-sc-stagger="60">
+    {{ range .Site.Data.highlights.focus }}
+    <li class="focus-card">
+      <h3 class="focus-title">{{ .title }}</h3>
+      <p class="focus-text">{{ .text }}</p>
+    </li>
     {{ end }}
-  </div>
+  </ul>
 </section>
 
 <div data-sc-in>
