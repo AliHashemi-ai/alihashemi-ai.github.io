@@ -14,10 +14,20 @@
   tags: ["LLM Compression", "Distillation", "Block Removal", "Megatron"]
   image: "images/projects/llm-compression.webp"
   links:
+    - label: "Healing paper"
+      url: "https://arxiv.org/abs/2608.20953"
+    - label: "Healing on HF"
+      url: "https://huggingface.co/papers/2608.20953"
+    - label: "Distillation paper"
+      url: "https://arxiv.org/abs/2608.03796"
+    - label: "Distillation on HF"
+      url: "https://huggingface.co/papers/2608.03796"
+    - label: "Code"
+      url: "https://github.com/CompactifAI/Full-Chunked-KL-Loss"
     - label: "Block removal paper"
       url: "https://arxiv.org/abs/2602.00161"
-    - label: "Related publications"
-      url: "/publications/"
+    - label: "Block removal on HF"
+      url: "https://huggingface.co/papers/2602.00161"
 
 - title: "HyperNova 60B"
   org: "Multiverse Computing"
@@ -29,6 +39,10 @@
   links:
     - label: "Model"
       url: "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605"
+    - label: "Paper"
+      url: "https://arxiv.org/abs/2608.20953"
+    - label: "Paper on HF"
+      url: "https://huggingface.co/papers/2608.20953"
 
 - title: "Pulsar 16B"
   org: "Multiverse Computing"
@@ -67,6 +81,8 @@
       url: "https://arxiv.org/abs/2601.05913"
     - label: "PDF"
       url: "https://arxiv.org/pdf/2601.05913"
+    - label: "Code"
+      url: "https://github.com/p16i/subdistill"
 
 - title: "Histopathology Foundation Models"
   org: "BIFOLD"

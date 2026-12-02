@@ -35,6 +35,8 @@
       url: "https://arxiv.org/pdf/2608.03796"
     - label: "HF paper"
       url: "https://huggingface.co/papers/2608.03796"
+    - label: "Code"
+      url: "https://github.com/CompactifAI/Full-Chunked-KL-Loss"
 
 - title: "LLM Compression by Block Removal with Constrained Binary Optimization"
   authors: "D. Jansen, R. Rausch, <strong>A. Hashemi</strong>, D. Montero, R. Orús"
@@ -70,6 +72,8 @@
       url: "https://arxiv.org/abs/2601.05913"
     - label: "PDF"
       url: "https://arxiv.org/pdf/2601.05913"
+    - label: "Code"
+      url: "https://github.com/p16i/subdistill"
 
 - title: "How forgiving are M/EEG inverse solutions to noise level misspecification? An excursion into the BSI-Zoo"
   authors: "A. Negi, S. Haufe, A. Gramfort, <strong>A. Hashemi</strong>"
