@@ -26,7 +26,7 @@
 
   <ul class="sidebar-proof" data-sc-in aria-label="Highlights">
     {{ range .Site.Data.highlights.proof }}
-    <li><span class="proof-value">{{ .value }}</span><span class="proof-label">{{ .label }}</span></li>
+    <li{{ if .oneline }} class="proof-oneline"{{ end }}><span class="proof-value">{{ .value }}</span><span class="proof-label">{{ .label }}</span></li>
     {{ end }}
   </ul>
 </aside>

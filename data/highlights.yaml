@@ -6,7 +6,8 @@ proof:
   - value: "10+"
     label: "papers, including NeurIPS and IEEE TMI"
   - value: "Ph.D."
-    label: "TU Berlin, summa cum laude"
+    label: "TU Berlin (Distinction / summa cum laude)"
+    oneline: true
 focus:
   - title: "Frontier model evaluation"
     text: "Lead benchmarks and release gates, catching scoring errors before they pass as regressions."
