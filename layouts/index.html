@@ -92,7 +92,7 @@
   <h2>Selected Publications</h2>
   <a class="see-all" href="{{ "/publications/" | relURL }}">All publications →</a>
 </div>
-{{ $highlighted := where .Site.Data.publications "highlight" true }}
+{{ $highlighted := sort (where .Site.Data.publications "highlight" true) "homeOrder" }}
 {{ $rest := sort (where .Site.Data.publications "highlight" "ne" true) "year" "desc" }}
 <div class="pub-grid">
 {{ range $highlighted }}

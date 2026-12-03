@@ -6,6 +6,7 @@
   year: 2026
   type: "preprint"
   highlight: true
+  homeOrder: 4
   url: "https://arxiv.org/abs/2608.20953"
   image: "images/papers/2608.20953.webp"
   takeaway: "A practical healing recipe for compressed, 4-bit LLMs."
@@ -25,6 +26,7 @@
   year: 2026
   type: "preprint"
   highlight: true
+  homeOrder: 2
   url: "https://arxiv.org/abs/2608.03796"
   image: "images/papers/2608.03796.webp"
   takeaway: "Speeds up LLM distillation with offline top-K logits and a fused, chunked KL-divergence loss."
@@ -45,6 +47,8 @@
   details: "arXiv:2602.00161"
   year: 2026
   type: "preprint"
+  highlight: true
+  homeOrder: 3
   url: "https://arxiv.org/abs/2602.00161"
   image: "images/papers/2602.00161.webp"
   takeaway: "Compresses LLMs by removing redundant blocks, framed as constrained binary optimization."
@@ -64,6 +68,7 @@
   year: 2026
   type: "preprint"
   highlight: true
+  homeOrder: 5
   url: "https://arxiv.org/abs/2601.05913"
   image: "images/papers/2601.05913.webp"
   takeaway: "Distills lightweight domain experts from large models by identifying the subspace that matters."
@@ -184,6 +189,7 @@
   year: 2021
   type: "conference"
   highlight: true
+  homeOrder: 1
   url: "https://nips.cc/virtual/2021/poster/26345"
   image: "images/papers/neurips2021.webp"
   takeaway: "A fast hierarchical Bayesian inference algorithm for spatio-temporal regression in neuroimaging."
