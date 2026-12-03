@@ -72,8 +72,8 @@
 - title: "Foundation Model Distillation"
   org: "BIFOLD"
   period: "2022 – 2025"
-  metric: "80% smaller · 1% accuracy loss"
-  description: "Designed and shipped an interpretable distillation method that takes large foundation models from research prototype to a reproducible production pipeline, cutting size by 80% with only 1% accuracy loss."
+  metric: "Compact domain experts"
+  description: "Designed and shipped an interpretable distillation method that takes large foundation models from research prototype to a reproducible production pipeline, distilling them into much smaller domain experts that stay close to the original model's accuracy."
   tags: ["PyTorch", "Distillation", "Sparse Autoencoders"]
   image: "images/projects/foundation-distill.webp"
   links:

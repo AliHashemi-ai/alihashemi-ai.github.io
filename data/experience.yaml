@@ -17,7 +17,7 @@
   start: "Oct 2022"
   end: "Nov 2025"
   bullets:
-    - "Built an interpretable distillation method that compresses large foundation models from research prototype to production, cutting model size by 80% with only a 1% accuracy loss."
+    - "Built an interpretable distillation method that compresses large foundation models from research prototype to production, distilling them into much smaller domain experts that stay close to the original model's accuracy."
     - "Applied the same distillation approach to histopathology foundation models at scale, cutting inference latency by 60% and memory use by 40% with minimal accuracy impact."
     - "Built and shipped a multimodal retrieval-augmented generation system for clinical reporting, improving reporting efficiency by 15%."
   tags: ["Foundation Models", "Efficient Inference", "Distributed Training", "SAE", "Distillation", "PEFT", "Sparsity", "Transformers"]

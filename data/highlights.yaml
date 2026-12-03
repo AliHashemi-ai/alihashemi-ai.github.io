@@ -1,8 +1,8 @@
 # Recruiter-facing highlights. Every fact here comes from the CV (cv/1pageCV.tex).
 # Keep each focus line to about 14 words so the cards can be scanned in seconds.
 proof:
-  - value: "80%"
-    label: "smaller foundation model, with only 1% accuracy loss"
+  - value: "Tech Lead"
+    label: "of a cross-department LLM evaluation platform"
   - value: "10+"
     label: "papers, including NeurIPS and IEEE TMI"
   - value: "Ph.D."
