@@ -107,7 +107,7 @@ groups:
         metric: "Two open-weight models · Apache 2.0"
         description: "Collaborated on compression and evaluation of two open-weight models released by Multiverse Computing. HyperNova 60B has native tool calling, and Pulsar 16B is a hybrid Mamba2-Transformer mixture-of-experts model with tool calling."
         tags: ["Compression", "Evaluation", "Open weights"]
-        image: "images/projects/model-collab-cover.webp"
+        image: "images/projects/model-releases-cover.webp"
         links:
           - label: "HyperNova model"
             url: "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605"
