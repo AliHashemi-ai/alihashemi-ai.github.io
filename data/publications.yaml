@@ -148,8 +148,12 @@
   details: "Vol. 42, pp. 2502–2512"
   year: 2023
   type: "journal"
+  url: "https://doi.org/10.1109/TMI.2023.3256963"
   image: "images/papers/tmi2023a.webp"
   takeaway: "A Bayesian adaptive beamformer for correlated brain sources at high spatial resolution."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1109/TMI.2023.3256963"
 
 - title: "Bayesian algorithms for joint estimation of brain activity and noise in electromagnetic imaging"
   authors: "C. Cai, H. Kang, <strong>A. Hashemi</strong>, D. Chen, Y. Gao, M. Diwakar, S. Haufe, K. Sekihara, W. Wu, S. S. Nagarajan"
@@ -158,8 +162,12 @@
   details: "Vol. 42(3), pp. 762–773"
   year: 2023
   type: "journal"
+  url: "https://doi.org/10.1109/TMI.2022.3218074"
   image: "images/papers/tmi2023b.webp"
   takeaway: "Jointly estimates brain activity and sensor noise for electromagnetic brain imaging."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1109/TMI.2022.3218074"
 
 - title: "Empirical Bayesian localization of event-related time-frequency neural activity dynamics"
   authors: "C. Cai, L. Hinkley, Y. Gao, <strong>A. Hashemi</strong>, S. Haufe, K. Sekihara, S. S. Nagarajan"
@@ -208,8 +216,12 @@
   details: "Vol. 239, 118309"
   year: 2021
   type: "journal"
+  url: "https://doi.org/10.1016/j.neuroimage.2021.118309"
   image: "images/papers/ni2021a.webp"
   takeaway: "Unifies sparse Bayesian learning algorithms for brain imaging under one majorization-minimization framework."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1016/j.neuroimage.2021.118309"
 
 - title: "Robust estimation of noise for electromagnetic brain imaging with the Champagne algorithm"
   authors: "C. Cai, <strong>A. Hashemi</strong>, M. Diwakar, S. Haufe, K. Sekihara, S. S. Nagarajan"
