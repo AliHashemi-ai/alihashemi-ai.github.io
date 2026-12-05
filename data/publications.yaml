@@ -90,6 +90,10 @@
   image: "images/papers/tbme2026.webp"
   takeaway: "Stress-tests M/EEG source-imaging algorithms when the noise level is misestimated."
   links:
+    - label: "Paper"
+      url: "https://doi.org/10.1109/TBME.2026.3716156"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2025.03.12.642831"
     - label: "Code"
       url: "https://github.com/braindatalab/BSI-Zoo"
 
