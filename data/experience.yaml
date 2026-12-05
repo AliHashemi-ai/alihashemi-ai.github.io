@@ -13,15 +13,15 @@
   tags: ["LLM Evaluation", "Frontier Model Evaluation", "Benchmark Design", "LLM-as-judge", "Legal and Multilingual Evaluation and Benchmarking", "Agent Evaluation", "Agentic AI Coding", "Harness Development", "Continued Pretraining", "Mixture-of-Experts", "Long-Context Training", "SFT", "Post-training"]
 
 - role: "Machine Learning Research Scientist"
-  org: "BIFOLD (Berlin Institute for the Foundations of Learning and Data)"
+  org: "BIFOLD"
   location: "Berlin, Germany"
   start: "Oct 2022"
   end: "Nov 2025"
   bullets:
-    - "Cut foundation-model size by **80%** with only **1%** accuracy loss, using subspace-based distillation on 600M+ parameter teachers, turning large models into compact domain experts."
-    - "Applied that method to histopathology models on 100M image patches, cutting inference latency by **60%** and memory use by **40%** with minimal accuracy impact."
+    - "Cut foundation-model size by **80%** with only **1%** accuracy loss, using subspace-based interpretable distillation on 600M+ parameter teachers."
+    - "Applied the same distillation approach to histopathology foundation models on 100M image patches, cutting inference latency by **60%** and memory use by **40%** with minimal accuracy impact."
     - "Shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
-  tags: ["Foundation Models", "Efficient Inference", "Distributed Training", "SAE", "Distillation", "PEFT", "Sparsity", "Transformers"]
+  tags: ["Foundation Models", "Distillation", "Efficient Inference", "RAG", "PEFT", "Distributed Training"]
 
 - role: "Post-Doctoral Research Fellow"
   org: "Machine Learning Group, Technische Universität Berlin"
