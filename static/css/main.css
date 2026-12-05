@@ -192,7 +192,7 @@ img { max-width: 100%; display: block; }
 }
 .nav-toggle svg { width: 18px; height: 18px; }
 
-@media (max-width: 640px) {
+@media (max-width: 860px) {
   .nav-toggle { display: inline-flex; }
   .site-nav {
     position: absolute;
@@ -840,4 +840,125 @@ main { padding: 3rem 0 5rem; }
   }
   .media-card:hover { transform: none; }
   .sc-pending[data-sc-in], [data-sc-stagger] > .sc-pending { opacity: 1; transform: none; transition: none; }
+}
+
+/* Section rhythm and shared surfaces */
+.page-layout { grid-template-columns: var(--sidebar-width) minmax(0, 1fr); gap: clamp(2rem, 4vw, 3.2rem); }
+.page-content { width: 100%; overflow-wrap: anywhere; }
+.page-lede, .group-lede { max-width: 62ch; }
+.section-head, .group-head {
+  position: relative;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+.section-head::after, .group-head::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--accent);
+}
+.section-head { margin-block: 3.5rem 1.5rem; }
+.section-head h2, .group-head h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 1.15rem + 0.5vw, 1.55rem);
+}
+.project-group { margin-top: 3.5rem; scroll-margin-top: 6rem; }
+.group-head { margin-bottom: 1.5rem; }
+.group-lede { color: var(--text-muted); font-size: 0.95rem; margin: 0.65rem 0 0; }
+.project-grid, .pub-grid, .focus-grid { gap: 1.25rem; }
+.media-card, .focus-card, .featured-project {
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+.media-card .card-body { padding: 1.35rem; }
+.media-card .card-links { margin-top: auto; padding-top: 1rem; }
+.focus-card { border-top-width: 1px; }
+.focus-title { color: var(--accent-strong); }
+.focus-card:nth-child(even) .focus-title { color: var(--accent2-strong); }
+.media-card:focus-within, .featured-project:focus-within { border-color: var(--accent); }
+
+/* Project navigation */
+.jump-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0 0 2rem; }
+.jump-links .chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  line-height: 1.4;
+}
+.jump-links a:hover { color: var(--accent-strong); border-color: var(--accent); background: var(--accent-soft); }
+
+/* Featured project */
+.featured-project {
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: var(--bg-alt);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+}
+.featured-visual {
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid var(--border);
+  background: radial-gradient(ellipse at 50% 0, color-mix(in srgb, var(--accent) 15%, transparent), transparent 75%), var(--accent-soft);
+}
+.featured-pipeline { display: block; width: 100%; max-width: 440px; height: auto; }
+.pipeline-node rect { fill: var(--bg); stroke: var(--accent); stroke-width: 1.5; }
+.pipeline-node text { fill: var(--text); font: 600 12px var(--sans); }
+.pipeline-arrow { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linejoin: round; }
+.featured-body { padding: clamp(1.25rem, 3vw, 2rem); }
+.featured-body .project-head { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 0.6rem 1rem; margin-bottom: 1rem; }
+.project-label { color: var(--accent-strong); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.featured-body .project-title { font-family: var(--serif); font-size: clamp(1.5rem, 1.2rem + 1vw, 1.9rem); line-height: 1.25; margin-bottom: 0.6rem; }
+.featured-body .project-desc { max-width: 60ch; margin-bottom: 1.25rem; }
+.featured-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: 1.5rem; }
+.featured-link { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 48px; font-size: 0.9rem; font-weight: 600; }
+.featured-primary { padding: 0.65rem 1rem; background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); border-radius: 8px; }
+.featured-primary:hover { background: var(--accent-strong); color: var(--on-accent); border-color: var(--accent-strong); }
+.featured-secondary { padding-block: 0.6rem; }
+.featured-compact .featured-visual { padding-block: 1rem; }
+.featured-compact .featured-pipeline { max-width: 360px; }
+
+/* Comfortable controls and narrow screens */
+.theme-toggle, .nav-toggle, .sidebar-social a { width: 44px; height: 44px; }
+.site-nav a, .site-brand, .card-link, .pub-filter, .btn, .see-all { min-height: 44px; display: inline-flex; align-items: center; }
+.card-link { white-space: normal; line-height: 1.4; }
+.site-header .container { max-width: var(--max-width-wide); }
+.sidebar-role { white-space: normal; }
+.news-table { table-layout: fixed; }
+.news-table td { padding-block: 1rem; }
+.news-table .news-date { width: 92px; }
+.news-table td p:last-child { margin-bottom: 0; }
+html { scroll-padding-top: 6rem; }
+@media (max-width: 1000px) and (min-width: 861px) {
+  .page-layout { grid-template-columns: 220px minmax(0, 1fr); }
+}
+@media (max-width: 860px) {
+  .page-layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .page-content { max-width: 700px; margin-inline: auto; }
+  .sidebar { padding-bottom: 2rem; margin-bottom: 2.5rem; }
+  .sidebar::before { inset-inline: 0; }
+  .sidebar-cv { max-width: 22rem; }
+}
+@media (max-width: 768px) {
+  .project-grid, .pub-grid, .focus-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .site-nav { padding-inline: 1.25rem; max-height: calc(100dvh - 64px); overflow-y: auto; }
+  .site-nav a { padding-inline: 0.75rem; }
+  .section-head, .project-group { margin-top: 2.75rem; }
+  .featured-visual { padding: 1rem; }
+  .featured-actions { align-items: stretch; flex-direction: column; gap: 0.5rem; }
+  .featured-link { text-align: center; }
+}
+@media (max-width: 480px) {
+  .news-table .news-date { width: auto; padding-top: 1rem !important; }
+  .news-table td:last-child { padding-bottom: 1rem; }
+  .entry-meta { white-space: normal; }
+  .sidebar-proof li.proof-oneline { flex-wrap: wrap; white-space: normal; }
 }
