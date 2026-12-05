@@ -1,7 +1,12 @@
 {{ $f := .project }}
 {{ $compact := .compact | default false }}
 <section class="featured-project{{ if $compact }} featured-compact{{ end }}" data-sc-in>
-  <div class="featured-visual" aria-hidden="true">
+  {{ $svg := "" }}
+  {{ with $f.cover }}{{ with resources.Get (printf "covers/%s.svg" .) }}{{ $svg = . }}{{ end }}{{ end }}
+  <div class="featured-visual{{ if $svg }} featured-cover{{ end }}" aria-hidden="true">
+    {{ if $svg }}
+    {{ $svg.Content | safeHTML }}
+    {{ else }}
     <svg class="featured-pipeline" viewBox="0 0 360 120" width="360" height="120" focusable="false">
       <g class="pipeline-node">
         <rect x="8" y="36" width="84" height="48" rx="8"></rect>
@@ -18,6 +23,7 @@
       <path class="pipeline-arrow" d="M92 60 H138 M222 60 H268"></path>
       <path class="pipeline-arrow" d="M310 84 V104 H50 V84"></path>
     </svg>
+    {{ end }}
   </div>
   <div class="featured-body">
     <div class="project-head">

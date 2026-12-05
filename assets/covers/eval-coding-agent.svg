@@ -1,0 +1,74 @@
+<svg class="cover-svg cv-eca" viewBox="0 0 640 427" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="eca-bg" x2="1" y2="1"><stop stop-color="#163145"/><stop offset="1" stop-color="#122433"/></linearGradient>
+    <linearGradient id="eca-block" x2="0" y2="1"><stop stop-color="#233f51"/><stop offset="1" stop-color="#182d3b"/></linearGradient>
+    <radialGradient id="eca-halo"><stop stop-color="#7fb8da" stop-opacity=".12"/><stop offset="1" stop-color="#7fb8da" stop-opacity="0"/></radialGradient>
+    <pattern id="eca-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#42647a" opacity=".32"/></pattern>
+  </defs>
+  <style>
+    .cv-eca .eca-ambient{animation:eca-breathe calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-token{animation:eca-travel calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-cursor{animation:eca-edit calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-strike{stroke-dasharray:234;stroke-dashoffset:0;animation:eca-delete calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-row{animation:eca-fade calc(11s / var(--spd, 1)) ease-in-out infinite;opacity:.32}
+    .cv-eca .eca-alert{animation:eca-detect calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-audit{animation:eca-audit calc(11s / var(--spd, 1)) ease-in-out infinite}
+    .cv-eca .eca-glow{opacity:.55;transition:opacity .25s}
+    .media-card:hover .cv-eca .eca-glow,.media-card:focus-within .cv-eca .eca-glow,.featured-project:hover .cv-eca .eca-glow,.featured-project:focus-within .cv-eca .eca-glow{opacity:1}
+    .cv-eca.cv-paused *{animation-play-state:paused!important}
+    @keyframes eca-breathe{0%,100%{opacity:.55}50%{opacity:1}}
+    @keyframes eca-travel{0%,6%{transform:translateX(420px);opacity:1}12%{transform:translateX(420px);opacity:0}13%{transform:translateX(0);opacity:0}17%,22%{transform:translateX(0);opacity:1}33%,38%{transform:translateX(140px)}49%,54%{transform:translateX(280px)}68%,100%{transform:translateX(420px);opacity:1}}
+    @keyframes eca-edit{0%,8%{transform:translate(0,0);opacity:1}16%,38%{transform:translate(-45px,36px);opacity:0}45%{transform:translate(-45px,36px);opacity:1}53%{transform:translate(-234px,0)}64%,100%{transform:translate(0,0);opacity:1}}
+    @keyframes eca-delete{0%,8%{stroke-dashoffset:0;opacity:1}16%,52%{stroke-dashoffset:234;opacity:0}53%{stroke-dashoffset:234;opacity:1}64%,100%{stroke-dashoffset:0;opacity:1}}
+    @keyframes eca-fade{0%,8%,66%,100%{opacity:.32}18%,52%{opacity:1}}
+    @keyframes eca-detect{0%,8%,74%,100%{opacity:1}18%,64%{opacity:0}}
+    @keyframes eca-audit{0%,8%,78%,100%{stroke:#e3996b;fill:#3a3532}18%,65%{stroke:#7fb8da;fill:#1b3343}}
+    @media(prefers-reduced-motion:reduce){.cv-eca *{animation:none!important}}
+  </style>
+  <rect width="640" height="427" fill="url(#eca-bg)"/>
+  <rect width="640" height="427" fill="url(#eca-dots)"/>
+  <ellipse class="eca-ambient" cx="305" cy="190" rx="300" ry="200" fill="url(#eca-halo)"/>
+  <g fill="none" stroke="#537b93" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 142v23h420v-23"/><path d="M250 142v23m140-23v23"/>
+    <path d="m175 161 5 4-5 4m135-8 5 4-5 4m135-8 5 4-5 4"/>
+  </g>
+  <g fill="url(#eca-block)" stroke="#7fb8da" stroke-width="1.7">
+    <rect x="65" y="58" width="90" height="84" rx="17"/>
+    <rect x="205" y="58" width="90" height="84" rx="17"/>
+    <rect x="345" y="58" width="90" height="84" rx="17"/>
+    <rect class="eca-audit" x="485" y="58" width="90" height="84" rx="17" fill="#3a3532" stroke="#e3996b"/>
+  </g>
+  <g fill="none" stroke="#7fb8da" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M99 81h23v13H99zM110 94v10m-13 0h26m-26 0v12m26-12v12m-29 0h6m20 0h6"/>
+    <path d="m239 87-13 13 13 13m22-26 13 13-13 13m-8-30-7 34"/>
+    <circle cx="386" cy="96" r="14"/><path d="m396 107 13 14m-29-25 5 5 9-10"/>
+    <path d="M530 78 548 85v16c0 12-18 22-18 22s-18-10-18-22V85z" stroke="#e3996b"/>
+    <path d="m521 100 6 6 12-13" stroke="#e3996b"/>
+  </g>
+  <circle class="eca-token" cx="110" cy="165" r="5" fill="#e3996b" stroke="#f5c5a5" stroke-width="2" transform="translate(420 0)"/>
+  <rect x="57" y="207" width="310" height="177" rx="18" fill="#142a39" stroke="#42677f" stroke-width="1.5"/>
+  <g fill="#203c4e" stroke="#395e75">
+    <rect x="76" y="224" width="272" height="23" rx="6"/><rect x="76" y="254" width="272" height="23" rx="6"/>
+    <rect x="76" y="314" width="272" height="23" rx="6"/><rect x="76" y="344" width="272" height="23" rx="6"/>
+    <rect x="76" y="284" width="272" height="23" rx="6" stroke="#e3996b" stroke-opacity=".5"/>
+  </g>
+  <g fill="none" stroke="#7fb8da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m90 235 4 4 8-8m-12 34 4 4 8-8m-12 64 4 4 8-8m-12 34 4 4 8-8"/>
+    <g opacity=".55"><path d="M118 235h104m12 0h48m-164 30h77m12 0h91m-180 60h116m12 0h32m-160 30h86m12 0h74"/></g>
+    <g class="eca-row"><path d="m90 295 4 4 8-8M118 295h95m12 0h68"/></g>
+  </g>
+  <path class="eca-strike" d="M86 295h234" fill="none" stroke="#e3996b" stroke-width="2.5" stroke-linecap="round"/>
+  <path class="eca-cursor" d="m320 295 3 23 6-7 8 6 4-5-9-6 8-4z" fill="#e3996b" stroke="#142a39" stroke-width="2" stroke-linejoin="round"/>
+  <g class="eca-alert" fill="none" stroke="#e77f61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M342 302v-18l13 3-4 5-9-1" fill="#e77f61"/>
+    <path d="M367 295h20a14 14 0 0 0 14-14v-77a18 18 0 0 1 18-18h93a18 18 0 0 0 18-18v-20" stroke-dasharray="3 6"/>
+  </g>
+  <rect x="437" y="241" width="142" height="132" rx="18" fill="url(#eca-block)" stroke="#527c94" stroke-width="1.6"/>
+  <g fill="none" stroke="#42677f" stroke-linecap="round" stroke-width="2"><path d="M453 258h22m66 0h22M453 355h22m66 0h22"/></g>
+  <g class="eca-glow" stroke="#7fb8da" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M492 296v-13a16 16 0 0 1 32 0v13"/>
+    <rect x="482" y="296" width="52" height="39" rx="8" fill="#1a3243"/>
+    <circle cx="508" cy="312" r="3" fill="#7fb8da"/><path d="M508 315v7"/>
+  </g>
+  <g class="eca-glow" fill="#7fb8da"><circle cx="490" cy="347" r="2"/><circle cx="502" cy="347" r="2"/><circle cx="514" cy="347" r="2"/><circle cx="526" cy="347" r="2"/></g>
+</svg>

@@ -1,0 +1,172 @@
+<svg class="cover-svg cv-rel" viewBox="0 0 640 427" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    .cv-rel .rel-large,.cv-rel .rel-compact,.cv-rel .rel-check {
+      transform-box: fill-box; transform-origin: center;
+    }
+    .cv-rel .rel-large { animation: rel-compress calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .cv-rel .rel-flow { animation: rel-flow calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .cv-rel .rel-first { animation: rel-first calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .cv-rel .rel-second { animation: rel-second calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .cv-rel .rel-needle {
+      transform-box: fill-box; transform-origin: 0% 100%;
+      animation: rel-sweep calc(8s / var(--spd, 1)) ease-in-out infinite;
+    }
+    .cv-rel .rel-tick {
+      stroke-dasharray: 1; stroke-dashoffset: 0;
+      animation: rel-draw calc(8s / var(--spd, 1)) ease-in-out infinite;
+    }
+    .cv-rel .rel-check { animation: rel-pulse calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .cv-rel .rel-ambient { animation: rel-breathe calc(8s / var(--spd, 1)) ease-in-out infinite; }
+    .media-card:hover .cv-rel .rel-glow,
+    .media-card:focus-within .cv-rel .rel-glow,
+    .featured-project:hover .cv-rel .rel-glow,
+    .featured-project:focus-within .cv-rel .rel-glow { opacity: 1; }
+    .media-card:hover .cv-rel .rel-check circle,
+    .media-card:focus-within .cv-rel .rel-check circle,
+    .featured-project:hover .cv-rel .rel-check circle,
+    .featured-project:focus-within .cv-rel .rel-check circle { stroke: #f0b790; }
+    @keyframes rel-compress {
+      0%,8%,92%,100% { transform: scale(1); opacity: .55; }
+      28%,70% { transform: translateX(10px) scale(.85,.76); opacity: .28; }
+    }
+    @keyframes rel-flow {
+      0%,8%,75%,100% { transform: translateX(0); opacity: .65; }
+      18%,36% { transform: translateX(9px); opacity: 1; }
+      26%,44% { transform: translateX(0); opacity: .45; }
+    }
+    @keyframes rel-first {
+      0%,6%,82%,100% { transform: scale(1); opacity: 1; }
+      15%,24% { transform: scale(.9); opacity: 0; }
+      36% { transform: scale(1.035); opacity: 1; }
+      43%,75% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes rel-second {
+      0%,6%,82%,100% { transform: scale(1); opacity: 1; }
+      15%,31% { transform: scale(.9); opacity: 0; }
+      43% { transform: scale(1.035); opacity: 1; }
+      50%,75% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes rel-sweep {
+      0%,7%,78%,100% { transform: rotate(0deg); }
+      20%,42% { transform: rotate(-135deg); }
+      63%,72% { transform: rotate(0deg); }
+    }
+    @keyframes rel-draw {
+      0%,7%,78%,100% { stroke-dashoffset: 0; opacity: 1; }
+      20%,60% { stroke-dashoffset: 1; opacity: 0; }
+      61% { opacity: 1; stroke-dashoffset: 1; }
+      71% { stroke-dashoffset: 0; }
+    }
+    @keyframes rel-pulse {
+      0%,65%,80%,100% { transform: scale(1); }
+      73% { transform: scale(1.07); }
+    }
+    @keyframes rel-breathe { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+    .cv-rel.cv-paused * { animation-play-state: paused !important; }
+    @media (prefers-reduced-motion: reduce) { .cv-rel * { animation: none !important; } }
+  </style>
+
+  <defs>
+    <linearGradient id="rel-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#163145"/>
+      <stop offset="100%" stop-color="#122433"/>
+    </linearGradient>
+    <radialGradient id="rel-glowB" cx="22%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#7fb8da" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7fb8da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rel-glowO" cx="82%" cy="86%" r="50%">
+      <stop offset="0%" stop-color="#e3996b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e3996b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="rel-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#203e52"/>
+    </pattern>
+    <linearGradient id="rel-barBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d6a82"/>
+      <stop offset="100%" stop-color="#2a4d62"/>
+    </linearGradient>
+    <linearGradient id="rel-barOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d08a5c"/>
+      <stop offset="100%" stop-color="#8f5436"/>
+    </linearGradient>
+    <linearGradient id="rel-chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3544"/>
+      <stop offset="100%" stop-color="#162833"/>
+    </linearGradient>
+    <linearGradient id="rel-chipWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a241f"/>
+      <stop offset="100%" stop-color="#1c1814"/>
+    </linearGradient>
+    <filter id="rel-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0a1218" flood-opacity="0.4"/>
+    </filter>
+    <filter id="rel-glowOrange" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feFlood flood-color="#e3996b" flood-opacity="0.55"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="rel-glowBlue" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feFlood flood-color="#7fb8da" flood-opacity="0.45"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+
+  <rect width="640" height="427" fill="url(#rel-bg)"/>
+  <rect class="rel-ambient rel-glow" width="640" height="427" fill="url(#rel-glowB)"/>
+  <rect width="640" height="427" fill="url(#rel-glowO)"/>
+  <rect width="640" height="427" fill="url(#rel-dots)"/>
+
+
+  <g class="rel-large" opacity="0.55">
+    <rect x="36" y="88" width="156" height="254" rx="18" fill="url(#rel-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+    <rect x="50.0" y="104.0" width="128.0" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.96"/>
+<rect x="50.6" y="132.5" width="126.8" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.91"/>
+<rect x="51.2" y="161.0" width="125.6" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.86"/>
+<rect x="51.8" y="189.5" width="124.4" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.81"/>
+<rect x="52.4" y="218.0" width="123.2" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.76"/>
+<rect x="53.0" y="246.5" width="122.0" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.71"/>
+<rect x="53.6" y="275.0" width="120.8" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.66"/>
+<rect x="54.2" y="303.5" width="119.6" height="22.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.61"/>
+  </g>
+  
+    <g class="rel-flow" fill="none" stroke="#7fb8da" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M206 201.0 l13 14 l-13 14"/>
+      <path d="M222 201.0 l13 14 l-13 14" opacity="0.55"/>
+    </g>
+
+  <g class="rel-compact rel-first" filter="url(#rel-soft)">
+    <rect x="296" y="142" width="124" height="176" rx="16" fill="url(#rel-chip)" stroke="#7fb8da" stroke-width="1.8"/>
+    <rect x="309.0" y="160.0" width="98.0" height="27.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.96"/>
+<rect x="309.6" y="197.5" width="96.8" height="27.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.91"/>
+<rect x="310.2" y="235.0" width="95.6" height="27.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.86"/>
+<rect x="310.8" y="272.5" width="94.4" height="27.5" rx="3.5" fill="url(#rel-barBlue)" opacity="0.81"/>
+  </g>
+  <g class="rel-compact rel-second" filter="url(#rel-soft)">
+    <rect x="442" y="142" width="124" height="176" rx="16" fill="url(#rel-chipWarm)" stroke="#e3996b" stroke-width="1.8"/>
+    <rect x="455.0" y="160.0" width="98.0" height="27.5" rx="3.5" fill="url(#rel-barOrange)" opacity="0.96"/>
+<rect x="455.6" y="197.5" width="96.8" height="27.5" rx="3.5" fill="url(#rel-barOrange)" opacity="0.91"/>
+<rect x="456.2" y="235.0" width="95.6" height="27.5" rx="3.5" fill="url(#rel-barOrange)" opacity="0.86"/>
+<rect x="456.8" y="272.5" width="94.4" height="27.5" rx="3.5" fill="url(#rel-barOrange)" opacity="0.81"/>
+  </g>
+  
+    <g>
+      <path d="M360.4 98.0 A 40 40 0 1 1 429.6 98.0" fill="none" stroke="#3a5566" stroke-width="7" stroke-linecap="round" />
+      <path d="M360.4 98.0 A 40 40 0 1 1 433.5 67.0" fill="none" stroke="#7fb8da" stroke-width="7" stroke-linecap="round" filter="url(#rel-glowBlue)"/>
+      <circle cx="395.0" cy="78" r="5.2" fill="#a9d3ec"/>
+      <line class="rel-needle" x1="395.0" y1="78" x2="422.9" y2="70.0" stroke="#e3996b" stroke-width="2.6" stroke-linecap="round" filter="url(#rel-glowOrange)"/>
+    </g>
+
+  
+    <g class="rel-check rel-glow" filter="url(#rel-glowOrange)">
+      <circle cx="479.0" cy="78" r="24" fill="#1a2b34" stroke="#e3996b" stroke-width="1.9"/>
+      <path class="rel-tick" pathLength="1" d="M470.5 79.2 l6.5 7.5 l13.5 -15.5" fill="none" stroke="#f0b790" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+
+</svg>

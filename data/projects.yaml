@@ -1,5 +1,6 @@
 featured:
   title: "Model Factory"
+  cover: "model-factory"
   org: "Multiverse Computing"
   period: "2026"
   metric: "Public post and interactive demo"
@@ -23,6 +24,7 @@ groups:
         description: "Lead LLM evaluation from benchmark design to release gates, for frontier, legal, multilingual and on-device models. Build LLM-as-judge scoring and automated graders, and score training checkpoints automatically so scoring errors are caught before they pass as regressions."
         tags: ["LLM Evaluation", "LLM-as-judge", "Reproducibility"]
         image: "images/projects/benchmarks-release-gates.webp"
+        cover: "eval-benchmarks"
 
       - title: "Coding Agent Evaluation"
         org: "Multiverse Computing"
@@ -31,6 +33,7 @@ groups:
         description: "Design and lead coding agent workflows that separate planning, implementation, review and audit. Evaluate them on real tasks with tests hidden from the agents, and check whether an agent disabled or deleted a test to make its changes pass."
         tags: ["Agent Evaluation", "Quality Gates", "Harness Development"]
         image: "images/projects/coding-agent-eval.webp"
+        cover: "eval-coding-agent"
 
   - id: "compression"
     title: "Distillation and Compression"
@@ -43,6 +46,7 @@ groups:
         description: "Develop knowledge distillation and quantization-aware healing for compressed Transformer, Mamba and mixture-of-experts models. These post-training healing methods restore quality so smaller LLMs can ship. Compression also includes removing redundant transformer blocks, framed as constrained binary optimization."
         tags: ["LLM Compression", "Distillation", "Block Removal", "Megatron"]
         image: "images/projects/compression-healing.webp"
+        cover: "compression-healing"
         links:
           - label: "Healing paper"
             url: "https://arxiv.org/abs/2608.20953"
@@ -66,6 +70,7 @@ groups:
         description: "Compress LLMs by removing redundant transformer blocks. Which blocks to remove is framed as a constrained binary optimization problem, which finds strong configurations beyond deleting consecutive regions."
         tags: ["LLM Compression", "Block Removal", "Optimization"]
         image: "images/projects/block-removal-cover.webp"
+        cover: "block-removal"
         links:
           - label: "Paper"
             url: "https://arxiv.org/abs/2602.00161"
@@ -81,6 +86,7 @@ groups:
         description: "Designed and shipped an interpretable distillation method that takes large foundation models from research prototype to a reproducible production pipeline, distilling them into much smaller domain experts that stay close to the original model's accuracy."
         tags: ["PyTorch", "Distillation", "Sparse Autoencoders"]
         image: "images/projects/foundation-distill-cover.webp"
+        cover: "foundation-distill"
         links:
           - label: "Paper"
             url: "https://arxiv.org/abs/2601.05913"
@@ -96,6 +102,7 @@ groups:
         description: "Applied the same distillation approach to gigapixel-scale histopathology models, cutting inference latency and memory use with minimal accuracy impact."
         tags: ["Computer Vision", "Efficient Inference", "Distributed Training"]
         image: "images/projects/histopathology-cover.webp"
+        cover: "histopathology"
 
   - id: "releases"
     title: "Model Releases"
@@ -108,6 +115,7 @@ groups:
         description: "Collaborated on compression and evaluation of two open-weight models released by Multiverse Computing. HyperNova 60B has native tool calling, and Pulsar 16B is a hybrid Mamba2-Transformer mixture-of-experts model with tool calling."
         tags: ["Compression", "Evaluation", "Open weights"]
         image: "images/projects/model-releases-cover.webp"
+        cover: "model-releases"
         links:
           - label: "HyperNova model"
             url: "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605"
@@ -129,6 +137,7 @@ groups:
         description: "Built and shipped a production retrieval-augmented generation pipeline for clinical reporting, serving multimodal models at low latency and improving reporting efficiency by 15%."
         tags: ["RAG", "vLLM", "TensorRT", "PEFT"]
         image: "images/projects/clinical-rag.webp"
+        cover: "clinical-rag"
 
       - title: "Open-Source Neuroimaging Toolkit"
         org: "QAI Labs"
@@ -137,6 +146,7 @@ groups:
         description: "Directed development of an open-source brain-imaging software package with a full CI/CD pipeline, now widely adopted as a benchmark in the neuroimaging community."
         tags: ["Open Source", "CI/CD", "Docker"]
         image: "images/projects/neuroimaging-toolkit.webp"
+        cover: "neuroimaging-toolkit"
         links:
           - label: "Code"
             url: "https://github.com/braindatalab/BSI-Zoo"

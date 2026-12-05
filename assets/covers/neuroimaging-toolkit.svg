@@ -1,0 +1,69 @@
+<svg class="cover-svg cv-neu" viewBox="0 0 640 427" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><style>
+.cv-neu .neu-scan{animation:neu-sweep calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-scanb{animation:neu-sweepb calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-p{transform-box:fill-box;transform-origin:center;animation:neu-pulse calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-p2{animation-delay:calc(-2.5s / var(--spd,1))}
+.cv-neu .neu-p3{animation-delay:calc(-5s / var(--spd,1))}
+.cv-neu .neu-p4{animation-delay:calc(-7.5s / var(--spd,1))}
+.cv-neu .neu-grid{animation:neu-breathe calc(9s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-tick{animation:neu-run calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-s1{animation:neu-st1 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-s2{animation:neu-st2 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-s3{animation:neu-st3 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-box{transform-box:fill-box;transform-origin:center;animation:neu-bob calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-lid{animation:neu-lid calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-neu .neu-flow{stroke-dasharray:5 7;animation:neu-dash calc(6s / var(--spd,1)) linear infinite}
+@keyframes neu-sweep{0%{transform:translateX(0)}50%{transform:translateX(260px)}100%{transform:translateX(0)}}
+@keyframes neu-sweepb{0%,100%{opacity:.25}50%{opacity:.5}}
+@keyframes neu-pulse{0%,100%{opacity:.55;transform:scale(1)}12%{opacity:1;transform:scale(1.5)}30%{opacity:.55;transform:scale(1)}}
+@keyframes neu-breathe{0%,100%{opacity:.45}50%{opacity:.8}}
+@keyframes neu-run{0%{transform:translateX(0);opacity:.2}8%{opacity:1}30%{transform:translateX(0)}45%{transform:translateX(120px)}60%{transform:translateX(120px)}75%{transform:translateX(240px);opacity:1}90%{transform:translateX(240px);opacity:.2}100%{transform:translateX(0);opacity:.2}}
+@keyframes neu-st1{0%,100%{stroke:#7fb8da;fill-opacity:.1}10%,35%{stroke:#e3996b;fill-opacity:.25}}
+@keyframes neu-st2{0%,100%{stroke:#7fb8da;fill-opacity:.1}40%,60%{stroke:#e3996b;fill-opacity:.25}}
+@keyframes neu-st3{0%,100%{stroke:#7fb8da;fill-opacity:.1}65%,90%{stroke:#e3996b;fill-opacity:.25}}
+@keyframes neu-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes neu-lid{0%,60%,100%{opacity:.5}80%{opacity:1}}
+@keyframes neu-dash{to{stroke-dashoffset:-48}}
+.media-card:hover .cv-neu .neu-glow,.media-card:focus-within .cv-neu .neu-glow,.featured-project:hover .cv-neu .neu-glow{opacity:.9}
+.media-card:hover .cv-neu .neu-brain,.media-card:focus-within .cv-neu .neu-brain,.featured-project:hover .cv-neu .neu-brain{stroke-width:3.5;stroke:#a9d3ee}
+.media-card:hover .cv-neu .neu-lid,.media-card:focus-within .cv-neu .neu-lid,.featured-project:hover .cv-neu .neu-lid{opacity:1}
+.cv-neu.cv-paused *{animation-play-state:paused !important}
+@media (prefers-reduced-motion:reduce){.cv-neu *{animation:none !important}}
+</style>
+<defs>
+<radialGradient id="neu-bg" cx="40%" cy="38%" r="80%"><stop offset="0" stop-color="#16304d"/><stop offset="1" stop-color="#0a1626"/></radialGradient>
+<radialGradient id="neu-gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7fb8da" stop-opacity=".35"/><stop offset="1" stop-color="#7fb8da" stop-opacity="0"/></radialGradient>
+<linearGradient id="neu-sc" x1="0" x2="1"><stop offset="0" stop-color="#e3996b" stop-opacity="0"/><stop offset="1" stop-color="#e3996b" stop-opacity=".55"/></linearGradient>
+<pattern id="neu-dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#7fb8da" fill-opacity=".22"/></pattern>
+<pattern id="neu-src" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.6" fill="#7fb8da"/></pattern>
+<clipPath id="neu-clip"><path d="M150 180C140 120 190 70 260 70C330 62 385 95 395 150C415 160 410 195 385 205C380 235 350 245 330 238C320 262 295 262 285 242C265 252 245 245 235 230C200 240 160 225 150 180Z"/></clipPath>
+</defs>
+<rect width="640" height="427" fill="url(#neu-bg)"/>
+<rect width="640" height="427" fill="url(#neu-dots)"/>
+<ellipse class="neu-glow" cx="272" cy="160" rx="190" ry="130" fill="url(#neu-gl)" opacity=".6"/>
+<g clip-path="url(#neu-clip)">
+<path d="M150 180C140 120 190 70 260 70C330 62 385 95 395 150C415 160 410 195 385 205C380 235 350 245 330 238C320 262 295 262 285 242C265 252 245 245 235 230C200 240 160 225 150 180Z" fill="#7fb8da" fill-opacity=".08"/>
+<rect class="neu-grid" x="140" y="60" width="280" height="220" fill="url(#neu-src)" opacity=".5"/>
+<g class="neu-scan"><rect class="neu-scanb" x="120" y="55" width="60" height="215" fill="url(#neu-sc)"/><rect x="178" y="55" width="2.5" height="215" fill="#e3996b" opacity=".9"/></g>
+</g>
+<path class="neu-brain" d="M150 180C140 120 190 70 260 70C330 62 385 95 395 150C415 160 410 195 385 205C380 235 350 245 330 238C320 262 295 262 285 242C265 252 245 245 235 230C200 240 160 225 150 180Z" fill="none" stroke="#7fb8da" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M200 130C220 110 245 118 255 138M270 95C285 115 310 112 322 130M300 190C320 178 345 185 352 205M215 185C235 198 255 190 262 172" fill="none" stroke="#7fb8da" stroke-opacity=".4" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 244C298 268 306 282 312 292" fill="none" stroke="#7fb8da" stroke-width="2.4" stroke-linecap="round" opacity=".7"/>
+<circle class="neu-p" cx="215" cy="125" r="5" fill="#e3996b"/>
+<circle class="neu-p neu-p2" cx="318" cy="108" r="5" fill="#e3996b"/>
+<circle class="neu-p neu-p3" cx="350" cy="190" r="5" fill="#e3996b"/>
+<circle class="neu-p neu-p4" cx="238" cy="190" r="5" fill="#e3996b"/>
+<g fill="none" stroke-width="2.2" stroke-linejoin="round">
+<rect class="neu-s1" x="70" y="320" width="100" height="40" rx="12" stroke="#7fb8da" fill="#7fb8da" fill-opacity=".1"/>
+<rect class="neu-s2" x="190" y="320" width="100" height="40" rx="12" stroke="#7fb8da" fill="#7fb8da" fill-opacity=".1"/>
+<rect class="neu-s3" x="310" y="320" width="100" height="40" rx="12" stroke="#7fb8da" fill="#7fb8da" fill-opacity=".1"/>
+</g>
+<path d="M172 340H188M292 340H308" stroke="#7fb8da" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+<g class="neu-tick"><circle cx="120" cy="340" r="11" fill="#0a1626" stroke="#e3996b" stroke-width="2"/><path d="M114 340L118.5 344.5L127 335" fill="none" stroke="#e3996b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path class="neu-flow" d="M412 340H520V232" fill="none" stroke="#e3996b" stroke-opacity=".7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="neu-box" fill="none" stroke="#7fb8da" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M520 130L565 154V204L520 228L475 204V154Z" fill="#7fb8da" fill-opacity=".08"/>
+<path d="M475 154L520 178L565 154M520 178V228"/>
+<path class="neu-lid" d="M497 142L542 166" stroke="#e3996b"/>
+</g>
+</svg>

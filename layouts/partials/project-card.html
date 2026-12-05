@@ -1,8 +1,16 @@
 <div class="project-card media-card" data-sc-in>
+  {{ $svg := "" }}
+  {{ with .cover }}{{ with resources.Get (printf "covers/%s.svg" .) }}{{ $svg = . }}{{ end }}{{ end }}
+  {{ if $svg }}
+  <div class="card-media card-cover" role="img" aria-label="Animated illustration for the {{ .title }} project">
+    {{ $svg.Content | safeHTML }}
+  </div>
+  {{ else }}
   {{ with .image }}
   <div class="card-media">
     <img src="{{ . | relURL }}" alt="Cover image for the {{ $.title }} project" width="640" height="427" loading="lazy" decoding="async">
   </div>
+  {{ end }}
   {{ end }}
   <div class="card-body">
     <div class="project-head">

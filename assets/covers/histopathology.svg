@@ -1,0 +1,207 @@
+<svg class="cover-svg cv-his" viewBox="0 0 640 427" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<style>
+.cv-his .his-tile{transform-box:fill-box;transform-origin:center;animation:his-wave calc(8s / var(--spd, 1)) ease-in-out infinite}
+.cv-his .his-ambient{animation:his-breathe calc(8s / var(--spd, 1)) ease-in-out infinite}
+.cv-his .his-stream{opacity:0;animation:his-flow calc(8s / var(--spd, 1)) ease-in-out infinite}
+.cv-his .his-fill{opacity:0;transform-box:fill-box;transform-origin:left center;animation:his-ripple calc(8s / var(--spd, 1)) ease-in-out infinite}
+@keyframes his-wave{0%,34%,100%{opacity:1;transform:scale(1)}9%{opacity:.82;transform:scale(1)}18%{opacity:1;transform:scale(1.035)}}
+@keyframes his-flow{0%,30%,62%,100%{opacity:0;transform:translateX(0)}34%{opacity:.9;transform:translateX(0)}57%{opacity:.9;transform:translateX(141px)}61%{opacity:0;transform:translateX(145px)}}
+@keyframes his-ripple{0%,55%,84%,100%{opacity:0;transform:scaleX(1)}56%{opacity:0;transform:scaleX(.05)}61%{opacity:.85;transform:scaleX(1)}72%{opacity:.35;transform:scaleX(1)}}
+@keyframes his-breathe{0%,100%{opacity:1}50%{opacity:.55}}
+.media-card:hover .cv-his .his-glow,.media-card:focus-within .cv-his .his-glow,.featured-project:hover .cv-his .his-glow,.featured-project:focus-within .cv-his .his-glow{stroke:#b6def4;stroke-width:2.7}
+.cv-his.cv-paused *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.cv-his *{animation:none!important}}
+</style>
+<defs><path id="his-tissue-0" d="M12,30 C8,12 24,6 34,16 C48,8 54,28 42,36 C54,48 28,56 22,44 C10,52 8,40 12,30 Z"/><path id="his-tissue-1" d="M20,14 C36,4 54,18 46,32 C58,42 40,56 26,50 C10,58 6,36 14,28 C8,18 12,16 20,14 Z"/><path id="his-tissue-2" d="M16,18 C28,6 50,12 48,28 C58,36 44,54 30,50 C18,58 6,44 10,32 C4,22 8,20 16,18 Z"/><path id="his-tissue-3" d="M14,24 C10,10 30,4 40,14 C54,10 56,30 44,38 C50,52 26,56 20,44 C8,46 10,32 14,24 Z"/><path id="his-tissue-4" d="M18,16 C32,6 50,16 44,30 C56,34 48,54 32,50 C16,58 6,40 12,30 C8,20 10,18 18,16 Z"/><path id="his-tissue-5" d="M10,32 C12,14 28,8 36,18 C50,12 56,32 44,40 C52,54 24,58 18,46 C6,48 6,38 10,32 Z"/><g id="his-nuclei" fill="#2a1c22" opacity="0.8"><circle cx="16" cy="22" r="1.7"/><circle cx="28" cy="32" r="1.5"/><circle cx="43" cy="20" r="1.8"/><circle cx="39" cy="47" r="1.7"/><circle cx="20" cy="48" r="1.4"/></g>
+<linearGradient id="his-bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#163145"/>
+<stop offset="100%" stop-color="#122433"/>
+</linearGradient>
+<radialGradient id="his-glowB" cx="22%" cy="18%" r="58%">
+<stop offset="0%" stop-color="#7fb8da" stop-opacity="0.20"/>
+<stop offset="100%" stop-color="#7fb8da" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="his-glowO" cx="82%" cy="86%" r="50%">
+<stop offset="0%" stop-color="#e3996b" stop-opacity="0.16"/>
+<stop offset="100%" stop-color="#e3996b" stop-opacity="0"/>
+</radialGradient>
+<pattern id="his-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="0.7" fill="#203e52"/>
+</pattern>
+<linearGradient id="his-barBlue" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3d6a82"/>
+<stop offset="100%" stop-color="#2a4d62"/>
+</linearGradient>
+<linearGradient id="his-barOrange" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#d08a5c"/>
+<stop offset="100%" stop-color="#8f5436"/>
+</linearGradient>
+<linearGradient id="his-chip" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#1e3544"/>
+<stop offset="100%" stop-color="#162833"/>
+</linearGradient>
+<linearGradient id="his-chipWarm" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#2a241f"/>
+<stop offset="100%" stop-color="#1c1814"/>
+</linearGradient>
+<linearGradient id="his-subspace" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#7fb8da" stop-opacity="0.15"/>
+<stop offset="30%" stop-color="#7fb8da" stop-opacity="0.95"/>
+<stop offset="70%" stop-color="#e3996b" stop-opacity="0.95"/>
+<stop offset="100%" stop-color="#e3996b" stop-opacity="0.15"/>
+</linearGradient>
+<filter id="his-soft" x="-25%" y="-25%" width="150%" height="150%">
+<feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0a1218" flood-opacity="0.4"/>
+</filter>
+<filter id="his-glowOrange" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feFlood flood-color="#e3996b" flood-opacity="0.55"/>
+<feComposite in2="b" operator="in"/>
+<feMerge>
+<feMergeNode/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+<filter id="his-glowBlue" x="-50%" y="-50%" width="200%" height="200%">
+<feGaussianBlur stdDeviation="3" result="b"/>
+<feFlood flood-color="#7fb8da" flood-opacity="0.45"/>
+<feComposite in2="b" operator="in"/>
+<feMerge>
+<feMergeNode/>
+<feMergeNode in="SourceGraphic"/>
+</feMerge>
+</filter>
+</defs>
+<rect width="640" height="427" fill="url(#his-bg)"/>
+<rect class="his-ambient" width="640" height="427" fill="url(#his-glowB)"/>
+<rect width="640" height="427" fill="url(#his-glowO)"/>
+<rect width="640" height="427" fill="url(#his-dots)"/>
+<defs>
+<clipPath id="his-t0"><rect x="40" y="82.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t1"><rect x="107" y="82.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t2"><rect x="174" y="82.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t3"><rect x="241" y="82.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t4"><rect x="40" y="149.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t5"><rect x="107" y="149.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t6"><rect x="174" y="149.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t7"><rect x="241" y="149.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t8"><rect x="40" y="216.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t9"><rect x="107" y="216.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t10"><rect x="174" y="216.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t11"><rect x="241" y="216.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t12"><rect x="40" y="283.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t13"><rect x="107" y="283.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t14"><rect x="174" y="283.0" width="62" height="62" rx="8"/></clipPath><clipPath id="his-t15"><rect x="241" y="283.0" width="62" height="62" rx="8"/></clipPath>
+</defs>
+<g class="his-tile" style="animation-delay:calc(0.00s / var(--spd, 1))">
+<rect x="40" y="82.0" width="62" height="62" rx="8" fill="#4a2e36" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t0)" style="color:#8a5a5c"><use href="#his-tissue-0" transform="translate(40 82.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t0)" style="color:#c9a28e" opacity="0.72"><use href="#his-tissue-1" transform="translate(44.96 89.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(40 82)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.18s / var(--spd, 1))">
+<rect x="107" y="82.0" width="62" height="62" rx="8" fill="#3a4a4c" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t1)" style="color:#6d8a7a"><use href="#his-tissue-2" transform="translate(107 82.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t1)" style="color:#c4b49a" opacity="0.72"><use href="#his-tissue-3" transform="translate(111.96 89.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(107 82)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.36s / var(--spd, 1))">
+<rect x="174" y="82.0" width="62" height="62" rx="8" fill="#4a3040" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t2)" style="color:#7a4e5e"><use href="#his-tissue-1" transform="translate(174 82.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t2)" style="color:#d0a8a0" opacity="0.72"><use href="#his-tissue-4" transform="translate(178.96 89.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(174 82)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.54s / var(--spd, 1))">
+<rect x="241" y="82.0" width="62" height="62" rx="8" fill="#2f3e44" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t3)" style="color:#5a6e6a"><use href="#his-tissue-3" transform="translate(241 82.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t3)" style="color:#b8c0a8" opacity="0.72"><use href="#his-tissue-5" transform="translate(245.96 89.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(241 82)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.18s / var(--spd, 1))">
+<rect x="40" y="149.0" width="62" height="62" rx="8" fill="#52363a" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t4)" style="color:#9a6a62"><use href="#his-tissue-4" transform="translate(40 149.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t4)" style="color:#e0c4b0" opacity="0.72"><use href="#his-tissue-0" transform="translate(44.96 156.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(40 149)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.36s / var(--spd, 1))">
+<rect x="107" y="149.0" width="62" height="62" rx="8" fill="#3c3544" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t5)" style="color:#6a5a70"><use href="#his-tissue-5" transform="translate(107 149.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t5)" style="color:#c8b0b8" opacity="0.72"><use href="#his-tissue-2" transform="translate(111.96 156.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(107 149)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.54s / var(--spd, 1))">
+<rect x="174" y="149.0" width="62" height="62" rx="8" fill="#3a3830" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t6)" style="color:#7a6a50"><use href="#his-tissue-0" transform="translate(174 149.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t6)" style="color:#d4c4a0" opacity="0.72"><use href="#his-tissue-1" transform="translate(178.96 156.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(174 149)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.72s / var(--spd, 1))">
+<rect x="241" y="149.0" width="62" height="62" rx="8" fill="#4a3a38" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t7)" style="color:#8a6058"><use href="#his-tissue-2" transform="translate(241 149.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t7)" style="color:#d8b8a8" opacity="0.72"><use href="#his-tissue-3" transform="translate(245.96 156.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(241 149)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.36s / var(--spd, 1))">
+<rect x="40" y="216.0" width="62" height="62" rx="8" fill="#2e3c40" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t8)" style="color:#4e6a68"><use href="#his-tissue-1" transform="translate(40 216.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t8)" style="color:#a8c0b4" opacity="0.72"><use href="#his-tissue-4" transform="translate(44.96 223.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(40 216)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.54s / var(--spd, 1))">
+<rect x="107" y="216.0" width="62" height="62" rx="8" fill="#4c3038" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t9)" style="color:#8a5460"><use href="#his-tissue-3" transform="translate(107 216.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t9)" style="color:#d0a0a0" opacity="0.72"><use href="#his-tissue-5" transform="translate(111.96 223.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(107 216)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.72s / var(--spd, 1))">
+<rect x="174" y="216.0" width="62" height="62" rx="8" fill="#3a4038" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t10)" style="color:#6a7a60"><use href="#his-tissue-4" transform="translate(174 216.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t10)" style="color:#c0c8a4" opacity="0.72"><use href="#his-tissue-0" transform="translate(178.96 223.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(174 216)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.90s / var(--spd, 1))">
+<rect x="241" y="216.0" width="62" height="62" rx="8" fill="#453440" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t11)" style="color:#7a5868"><use href="#his-tissue-5" transform="translate(241 216.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t11)" style="color:#d4b0b8" opacity="0.72"><use href="#his-tissue-2" transform="translate(245.96 223.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(241 216)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.54s / var(--spd, 1))">
+<rect x="40" y="283.0" width="62" height="62" rx="8" fill="#38342e" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t12)" style="color:#6a5e48"><use href="#his-tissue-0" transform="translate(40 283.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t12)" style="color:#c8b898" opacity="0.72"><use href="#his-tissue-1" transform="translate(44.96 290.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(40 283)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.72s / var(--spd, 1))">
+<rect x="107" y="283.0" width="62" height="62" rx="8" fill="#403848" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t13)" style="color:#6a5870"><use href="#his-tissue-2" transform="translate(107 283.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t13)" style="color:#c4b0c4" opacity="0.72"><use href="#his-tissue-3" transform="translate(111.96 290.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(107 283)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(0.90s / var(--spd, 1))">
+<rect x="174" y="283.0" width="62" height="62" rx="8" fill="#4a3834" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t14)" style="color:#8a6254"><use href="#his-tissue-1" transform="translate(174 283.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t14)" style="color:#e0c0a8" opacity="0.72"><use href="#his-tissue-4" transform="translate(178.96 290.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(174 283)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-tile" style="animation-delay:calc(1.08s / var(--spd, 1))">
+<rect x="241" y="283.0" width="62" height="62" rx="8" fill="#324044" stroke="#243844" stroke-width="1"/>
+<g clip-path="url(#his-t15)" style="color:#5a7470"><use href="#his-tissue-3" transform="translate(241 283.0) scale(1.069)" fill="currentColor"/></g>
+<g clip-path="url(#his-t15)" style="color:#b8d0c4" opacity="0.72"><use href="#his-tissue-5" transform="translate(245.96 290.44) scale(0.834)" fill="currentColor"/></g>
+<g transform="translate(241 283)"><use href="#his-nuclei"/></g>
+</g>
+<g class="his-glow" fill="none" stroke="#7fb8da" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M321 199.5 l12 14 l-12 14"/>
+<path d="M337 199.5 l12 14 l-12 14" opacity="0.55"/>
+</g>
+<rect class="his-stream" x="307" y="206" width="9" height="9" rx="2" fill="#7fb8da" style="animation-delay:calc(0.00s / var(--spd, 1))"/>
+<rect class="his-stream" x="307" y="209" width="9" height="9" rx="2" fill="#d4b0b8" style="animation-delay:calc(0.24s / var(--spd, 1))"/>
+<rect class="his-stream" x="307" y="212" width="9" height="9" rx="2" fill="#e3996b" style="animation-delay:calc(0.48s / var(--spd, 1))"/>
+<g opacity="0.28">
+<rect x="430" y="86" width="150" height="254" rx="16" fill="url(#his-chip)" stroke="#7fb8da" stroke-width="1.4"/>
+<rect x="444.0" y="102.0" width="122.0" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.96"/>
+<rect x="444.7" y="130.5" width="120.6" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.92"/>
+<rect x="445.4" y="159.0" width="119.2" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.88"/>
+<rect x="446.1" y="187.5" width="117.8" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.84"/>
+<rect x="446.8" y="216.0" width="116.4" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.80"/>
+<rect x="447.5" y="244.5" width="115.0" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.76"/>
+<rect x="448.2" y="273.0" width="113.6" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.72"/>
+<rect x="448.9" y="301.5" width="112.2" height="22.5" rx="3.5" fill="#2a4d62" opacity="0.68"/>
+</g>
+<g filter="url(#his-soft)">
+<rect x="454" y="128" width="126" height="170" rx="16" fill="url(#his-chipWarm)" stroke="#e3996b" stroke-width="1.8"/>
+<rect x="468.0" y="146.0" width="98.0" height="26.0" rx="3.5" fill="url(#his-barOrange)" opacity="0.96"/>
+<rect x="468.7" y="182.0" width="96.6" height="26.0" rx="3.5" fill="url(#his-barOrange)" opacity="0.92"/>
+<rect x="469.4" y="218.0" width="95.2" height="26.0" rx="3.5" fill="url(#his-barOrange)" opacity="0.88"/>
+<rect x="470.1" y="254.0" width="93.8" height="26.0" rx="3.5" fill="url(#his-barOrange)" opacity="0.84"/>
+</g>
+<rect class="his-fill" x="468.0" y="146" width="98.0" height="26" rx="3.5" fill="#e3996b" style="animation-delay:calc(0.00s / var(--spd, 1))"/>
+<rect class="his-fill" x="468.7" y="182" width="96.6" height="26" rx="3.5" fill="#e3996b" style="animation-delay:calc(0.13s / var(--spd, 1))"/>
+<rect class="his-fill" x="469.4" y="218" width="95.2" height="26" rx="3.5" fill="#e3996b" style="animation-delay:calc(0.26s / var(--spd, 1))"/>
+<rect class="his-fill" x="470.1" y="254" width="93.8" height="26" rx="3.5" fill="#e3996b" style="animation-delay:calc(0.39s / var(--spd, 1))"/>
+</svg>

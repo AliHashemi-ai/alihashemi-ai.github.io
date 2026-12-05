@@ -52,4 +52,15 @@
       });
     }
   });
+  document.addEventListener("DOMContentLoaded", function () {
+    var covers = document.querySelectorAll(".cover-svg");
+    if (!covers.length || !("IntersectionObserver" in window)) return;
+    covers.forEach(function (c) { c.classList.add("cv-paused"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        e.target.classList.toggle("cv-paused", !e.isIntersecting);
+      });
+    }, { rootMargin: "100px" });
+    covers.forEach(function (c) { io.observe(c); });
+  });
 })();

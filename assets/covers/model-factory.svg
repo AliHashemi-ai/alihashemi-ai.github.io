@@ -1,0 +1,93 @@
+<svg class="cover-svg cv-mfy" viewBox="0 100 640 227" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<style>
+.cv-mfy *{transform-box:fill-box;transform-origin:center}
+.cv-mfy .mfy-grid{animation:mfy-breathe calc(9s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-glow{opacity:.55;animation:mfy-breathe calc(8s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-node{fill:#13294a;stroke:#7fb8da;stroke-width:1.6;stroke-opacity:.7}
+.cv-mfy .mfy-ln{fill:none;stroke:#7fb8da;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.cv-mfy .mfy-ic{fill:none;stroke:#7fb8da;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cv-mfy .mfy-or{fill:none;stroke:#e3996b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cv-mfy .mfy-pk{fill:#e3996b}
+.cv-mfy .mfy-pk1{animation:mfy-hop1 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-pk2{animation:mfy-hop2 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-pk3{animation:mfy-hop3 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-pk4{animation:mfy-hop4 calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-ck{fill:#e3996b}
+.cv-mfy .mfy-ck1{animation:mfy-ck1 calc(10s / var(--spd,1)) ease-out infinite}
+.cv-mfy .mfy-ck2{animation:mfy-ck2 calc(10s / var(--spd,1)) ease-out infinite}
+.cv-mfy .mfy-ck3{animation:mfy-ck3 calc(10s / var(--spd,1)) ease-out infinite}
+.cv-mfy .mfy-ringbg{fill:none;stroke:#7fb8da;stroke-opacity:.18;stroke-width:5}
+.cv-mfy .mfy-ring{fill:none;stroke:#e3996b;stroke-width:5;stroke-linecap:round;stroke-dasharray:226;stroke-dashoffset:60;animation:mfy-ring calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-needle{transform-box:view-box;transform-origin:520px 202px;transform:rotate(25deg);animation:mfy-needle calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-back{fill:none;stroke:#7fb8da;stroke-opacity:.3;stroke-width:1.6;stroke-dasharray:3 6;stroke-linecap:round}
+.cv-mfy .mfy-fb{fill:none;stroke:#e3996b;stroke-width:2;stroke-linecap:round;stroke-dasharray:100 100;animation:mfy-fb calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-arw{fill:#e3996b;animation:mfy-arw calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-spark{fill:#f3c9a9;animation:mfy-spark calc(10s / var(--spd,1)) ease-in-out infinite}
+.cv-mfy .mfy-train{animation:mfy-train calc(10s / var(--spd,1)) ease-in-out infinite}
+@keyframes mfy-breathe{0%,100%{opacity:.4}50%{opacity:.85}}
+@keyframes mfy-hop1{0%{opacity:0;transform:translateX(-41px)}2%{opacity:1;transform:translateX(-41px)}16%{opacity:1;transform:translateX(41px)}19%,100%{opacity:0;transform:translateX(41px)}}
+@keyframes mfy-hop2{0%,8%{opacity:0;transform:translateX(-41px)}10%{opacity:1;transform:translateX(-41px)}24%{opacity:1;transform:translateX(41px)}27%,100%{opacity:0;transform:translateX(41px)}}
+@keyframes mfy-hop3{0%,32%{opacity:0;transform:translateX(-41px)}34%{opacity:1;transform:translateX(-41px)}48%{opacity:1;transform:translateX(41px)}51%,100%{opacity:0;transform:translateX(41px)}}
+@keyframes mfy-hop4{0%,40%{opacity:0;transform:translateX(-41px)}42%{opacity:1;transform:translateX(-41px)}56%{opacity:1;transform:translateX(41px)}59%,100%{opacity:0;transform:translateX(41px)}}
+@keyframes mfy-ck1{0%,6%{opacity:.2;transform:scale(.6)}16%,100%{opacity:1;transform:scale(1)}}
+@keyframes mfy-ck2{0%,12%{opacity:.2;transform:scale(.6)}22%,100%{opacity:1;transform:scale(1)}}
+@keyframes mfy-ck3{0%,18%{opacity:.2;transform:scale(.6)}28%,100%{opacity:1;transform:scale(1)}}
+@keyframes mfy-ring{0%{stroke-dashoffset:60}8%,50%{stroke-dashoffset:226}72%,100%{stroke-dashoffset:60}}
+@keyframes mfy-needle{0%{transform:rotate(25deg)}8%,50%{transform:rotate(-55deg)}72%,100%{transform:rotate(25deg)}}
+@keyframes mfy-fb{0%{stroke-dashoffset:0;opacity:1}4%{stroke-dashoffset:0;opacity:0}5%,72%{stroke-dashoffset:100;opacity:0}74%{stroke-dashoffset:100;opacity:1}90%,100%{stroke-dashoffset:0;opacity:1}}
+@keyframes mfy-arw{0%{opacity:1}4%,86%{opacity:0}92%,100%{opacity:1}}
+@keyframes mfy-spark{0%,78%{opacity:1;transform:scale(1) rotate(0)}82%{opacity:.2;transform:scale(.4) rotate(0)}88%{opacity:1;transform:scale(1.35) rotate(45deg)}94%,100%{opacity:1;transform:scale(1) rotate(90deg)}}
+@keyframes mfy-train{0%,22%,40%,100%{transform:scale(1)}30%{transform:scale(1.03)}}
+.media-card:hover .cv-mfy .mfy-glow,.media-card:focus-within .cv-mfy .mfy-glow,.featured-project:hover .cv-mfy .mfy-glow,.featured-project:focus-within .cv-mfy .mfy-glow{opacity:1}
+.media-card:hover .cv-mfy .mfy-node,.media-card:focus-within .cv-mfy .mfy-node,.featured-project:hover .cv-mfy .mfy-node,.featured-project:focus-within .cv-mfy .mfy-node{stroke-opacity:1}
+.media-card:hover .cv-mfy .mfy-ln,.media-card:focus-within .cv-mfy .mfy-ln,.featured-project:hover .cv-mfy .mfy-ln,.featured-project:focus-within .cv-mfy .mfy-ln{stroke:#a9d3ec}
+.media-card:hover .cv-mfy .mfy-spark,.media-card:focus-within .cv-mfy .mfy-spark,.featured-project:hover .cv-mfy .mfy-spark,.featured-project:focus-within .cv-mfy .mfy-spark{fill:#fff}
+.cv-mfy.cv-paused *{animation-play-state:paused !important}
+@media (prefers-reduced-motion:reduce){.cv-mfy *{animation:none !important}}
+</style>
+<defs>
+<radialGradient id="mfy-bg" cx="50%" cy="48%" r="70%"><stop offset="0" stop-color="#16315a"/><stop offset="1" stop-color="#0b1730"/></radialGradient>
+<radialGradient id="mfy-gl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7fb8da" stop-opacity=".45"/><stop offset="1" stop-color="#7fb8da" stop-opacity="0"/></radialGradient>
+<pattern id="mfy-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#7fb8da"/></pattern>
+</defs>
+<rect width="640" height="427" fill="url(#mfy-bg)"/>
+<rect class="mfy-grid" width="640" height="427" fill="url(#mfy-dots)" opacity=".5"/>
+<ellipse class="mfy-glow" cx="320" cy="200" rx="250" ry="110" fill="url(#mfy-gl)"/>
+
+<path class="mfy-back" d="M520 234V270Q520 290 500 290H140Q120 290 120 270V240"/>
+<path class="mfy-fb" pathLength="100" d="M520 234V270Q520 290 500 290H140Q120 290 120 270V246"/>
+<polygon class="mfy-arw" points="113,248 127,248 120,235"/>
+
+<path class="mfy-ln" d="M172 190H266M368 190H462"/>
+<polygon points="266,184 276,190 266,196" fill="#7fb8da"/>
+<polygon points="462,184 472,190 462,196" fill="#7fb8da"/>
+
+<g transform="translate(221 190)"><rect class="mfy-pk mfy-pk1" x="-5" y="-5" width="10" height="10" rx="3"/></g>
+<g transform="translate(221 190)"><rect class="mfy-pk mfy-pk2" x="-5" y="-5" width="10" height="10" rx="3"/></g>
+<g transform="translate(419 190)"><rect class="mfy-pk mfy-pk3" x="-5" y="-5" width="10" height="10" rx="3"/></g>
+<g transform="translate(419 190)"><rect class="mfy-pk mfy-pk4" x="-5" y="-5" width="10" height="10" rx="3"/></g>
+
+<rect class="mfy-node" x="70" y="146" width="100" height="88" rx="20"/>
+<g>
+<ellipse class="mfy-ic" cx="120" cy="174" rx="16" ry="6"/>
+<path class="mfy-ic" d="M104 174V206A16 6 0 0 0 136 206V174M104 190A16 6 0 0 0 136 190"/>
+</g>
+
+<g class="mfy-train">
+<rect class="mfy-node" x="270" y="146" width="100" height="88" rx="20"/>
+<polygon class="mfy-ic" points="302,206 320,198 338,206 320,214"/>
+<polygon class="mfy-ic" points="302,194 320,186 338,194 320,202"/>
+<polygon class="mfy-or" points="302,182 320,174 338,182 320,190"/>
+</g>
+<circle class="mfy-ck mfy-ck1" cx="296" cy="130" r="4.5"/>
+<circle class="mfy-ck mfy-ck2" cx="320" cy="130" r="4.5"/>
+<circle class="mfy-ck mfy-ck3" cx="344" cy="130" r="4.5"/>
+<path class="mfy-spark" d="M388 134L391 144L401 147L391 150L388 160L385 150L375 147L385 144Z"/>
+
+<rect class="mfy-node" x="470" y="146" width="100" height="88" rx="20"/>
+<circle class="mfy-ringbg" cx="520" cy="190" r="36"/>
+<circle class="mfy-ring" cx="520" cy="190" r="36" transform="rotate(-90 520 190)"/>
+<path class="mfy-ic" d="M504 202A16 16 0 0 1 536 202"/>
+<line class="mfy-or mfy-needle" x1="520" y1="202" x2="520" y2="188"/>
+<circle cx="520" cy="202" r="3" fill="#e3996b"/>
+</svg>

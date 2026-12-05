@@ -970,3 +970,22 @@ html { scroll-padding-top: 6rem; }
   .entry-meta { white-space: normal; }
   .sidebar-proof li.proof-oneline { flex-wrap: wrap; white-space: normal; }
 }
+
+/* Animated project covers: inline SVGs, calm idle motion, livelier on hover or focus. */
+.card-cover { background: #163145; }
+.card-cover .cover-svg { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; }
+.media-card:hover .card-media,
+.media-card:focus-within .card-media,
+.featured-project:hover .featured-visual,
+.featured-project:focus-within .featured-visual { --spd: 2; }
+.featured-visual.featured-cover { background: #0b1730; padding: 0; }
+.featured-visual .cover-svg { display: block; width: 100%; height: auto; }
+.featured-cover .cover-svg {
+  max-width: 720px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.featured-compact .featured-cover .cover-svg { max-width: 560px; }
+@media (prefers-reduced-motion: reduce) {
+  .cover-svg * { animation: none !important; transition: none !important; }
+}

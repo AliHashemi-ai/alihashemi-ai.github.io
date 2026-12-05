@@ -1,0 +1,185 @@
+<svg class="cover-svg cv-blk" viewBox="0 0 640 427" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+
+
+<style>
+.cv-blk .blk-lift,.cv-blk .blk-slide,.cv-blk .blk-optimizer{transform-box:fill-box;transform-origin:center}
+.cv-blk .blk-lift{animation:blk-lift calc(10s / var(--spd, 1)) ease-in-out infinite}
+.cv-blk .blk-slide{animation:blk-slide calc(10s / var(--spd, 1)) ease-in-out infinite}
+.cv-blk .blk-s0{--blk-x:99px}.cv-blk .blk-s1,.cv-blk .blk-s2{--blk-x:33px}.cv-blk .blk-s3{--blk-x:-33px}.cv-blk .blk-s4{--blk-x:-99px}
+.cv-blk .blk-leader{stroke-dasharray:1;animation:blk-line calc(10s / var(--spd, 1)) ease-in-out infinite}
+.cv-blk .blk-ghost{animation:blk-slot calc(10s / var(--spd, 1)) ease-in-out infinite}
+.cv-blk .blk-optimizer{animation:blk-pulse calc(10s / var(--spd, 1)) ease-in-out infinite}
+.cv-blk .blk-ambient{animation:blk-breathe calc(8s / var(--spd, 1)) ease-in-out infinite}
+.media-card:hover .cv-blk .blk-glow,.media-card:focus-within .cv-blk .blk-glow,.featured-project:hover .cv-blk .blk-glow,.featured-project:focus-within .cv-blk .blk-glow{opacity:1;stroke:#ffd1ae}
+.media-card:hover .cv-blk .blk-leader,.media-card:focus-within .cv-blk .blk-leader,.featured-project:hover .cv-blk .blk-leader,.featured-project:focus-within .cv-blk .blk-leader{stroke:#ffd1ae;stroke-width:2}
+@keyframes blk-lift{0%,8%,48%,52%,90%,100%{transform:translateY(0);opacity:1}22%,34%{transform:translateY(52px);opacity:1}59%,79%{transform:translateY(-18px);opacity:0}}
+@keyframes blk-slide{0%,53%,91%,100%{transform:translateX(0)}64%,79%{transform:translateX(var(--blk-x))}}
+@keyframes blk-line{0%,8%,48%,52%,92%,100%{stroke-dashoffset:0;opacity:.8}20%,28%{stroke-dashoffset:1;opacity:0}38%{stroke-dashoffset:0;opacity:.8}59%,84%{stroke-dashoffset:0;opacity:0}}
+@keyframes blk-slot{0%,8%,48%,53%,91%,100%{opacity:1}22%,34%,63%,79%{opacity:0}}
+@keyframes blk-pulse{0%,20%,40%,100%{transform:scale(1)}28%,34%{transform:scale(1.18)}}
+@keyframes blk-breathe{0%,100%{opacity:1}50%{opacity:.55}}
+.cv-blk.cv-paused *{animation-play-state:paused !important}
+@media (prefers-reduced-motion:reduce){.cv-blk *{animation:none !important}}
+</style>
+  <defs>
+    <linearGradient id="blk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#163145"/>
+      <stop offset="100%" stop-color="#122433"/>
+    </linearGradient>
+    <radialGradient id="blk-glowB" cx="22%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#7fb8da" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7fb8da" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blk-glowO" cx="82%" cy="86%" r="50%">
+      <stop offset="0%" stop-color="#e3996b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e3996b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="blk-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.7" fill="#203e52"/>
+    </pattern>
+    <linearGradient id="blk-barBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3d6a82"/>
+      <stop offset="100%" stop-color="#2a4d62"/>
+    </linearGradient>
+    <linearGradient id="blk-barOrange" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d08a5c"/>
+      <stop offset="100%" stop-color="#8f5436"/>
+    </linearGradient>
+    <linearGradient id="blk-chip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3544"/>
+      <stop offset="100%" stop-color="#162833"/>
+    </linearGradient>
+    <linearGradient id="blk-chipWarm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a241f"/>
+      <stop offset="100%" stop-color="#1c1814"/>
+    </linearGradient>
+    <linearGradient id="blk-subspace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7fb8da" stop-opacity="0.15"/>
+      <stop offset="30%" stop-color="#7fb8da" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#e3996b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e3996b" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="blk-soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0a1218" flood-opacity="0.4"/>
+    </filter>
+    <filter id="blk-glowOrange" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feFlood flood-color="#e3996b" flood-opacity="0.55"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="blk-glowBlue" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feFlood flood-color="#7fb8da" flood-opacity="0.45"/>
+      <feComposite in2="b" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+
+  <rect width="640" height="427" fill="url(#blk-bg)"/>
+  <rect class="blk-ambient" width="640" height="427" fill="url(#blk-glowB)"/>
+  <rect width="640" height="427" fill="url(#blk-glowO)"/>
+  <rect width="640" height="427" fill="url(#blk-dots)"/>
+
+<rect x="45.0" y="340.0" width="550.0" height="7" rx="3.5" fill="#1a2f3c"/>
+
+    <g class="blk-optimizer blk-glow" filter="url(#blk-glowOrange)">
+      <rect x="310" y="36" width="20" height="20" rx="3"
+            transform="rotate(45 320 46)" fill="#1a2b34" stroke="#e3996b" stroke-width="1.7"/>
+      <circle cx="320" cy="46" r="3" fill="#e3996b"/>
+    </g>
+    
+<rect class="blk-ghost" x="129.0" y="128.0" width="52" height="196" rx="12" fill="#122433" fill-opacity="0.35" stroke="#3a5566" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect class="blk-ghost" x="327.0" y="128.0" width="52" height="196" rx="12" fill="#122433" fill-opacity="0.35" stroke="#3a5566" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect class="blk-ghost" x="459.0" y="128.0" width="52" height="196" rx="12" fill="#122433" fill-opacity="0.35" stroke="#3a5566" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+        <g class="blk-slide blk-s0" filter="url(#blk-soft)">
+          <rect x="63.0" y="128.0" width="52" height="196" rx="12"
+                fill="url(#blk-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+          <rect x="72.0" y="146.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.96"/>
+<rect x="72.7" y="189.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.92"/>
+<rect x="73.4" y="232.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.88"/>
+<rect x="74.1" y="275.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.84"/>
+        </g>
+        
+
+        <g class="blk-slide blk-s1" filter="url(#blk-soft)">
+          <rect x="195.0" y="128.0" width="52" height="196" rx="12"
+                fill="url(#blk-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+          <rect x="204.0" y="146.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.96"/>
+<rect x="204.7" y="189.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.92"/>
+<rect x="205.4" y="232.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.88"/>
+<rect x="206.1" y="275.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.84"/>
+        </g>
+        
+
+        <g class="blk-slide blk-s2" filter="url(#blk-soft)">
+          <rect x="261.0" y="128.0" width="52" height="196" rx="12"
+                fill="url(#blk-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+          <rect x="270.0" y="146.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.96"/>
+<rect x="270.7" y="189.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.92"/>
+<rect x="271.4" y="232.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.88"/>
+<rect x="272.1" y="275.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.84"/>
+        </g>
+        
+
+        <g class="blk-slide blk-s3" filter="url(#blk-soft)">
+          <rect x="393.0" y="128.0" width="52" height="196" rx="12"
+                fill="url(#blk-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+          <rect x="402.0" y="146.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.96"/>
+<rect x="402.7" y="189.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.92"/>
+<rect x="403.4" y="232.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.88"/>
+<rect x="404.1" y="275.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.84"/>
+        </g>
+        
+
+        <g class="blk-slide blk-s4" filter="url(#blk-soft)">
+          <rect x="525.0" y="128.0" width="52" height="196" rx="12"
+                fill="url(#blk-chip)" stroke="#7fb8da" stroke-width="1.6"/>
+          <rect x="534.0" y="146.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.96"/>
+<rect x="534.7" y="189.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.92"/>
+<rect x="535.4" y="232.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.88"/>
+<rect x="536.1" y="275.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barBlue)" opacity="0.84"/>
+        </g>
+        
+<path class="blk-leader" pathLength="1" d="M320 60 V 68 H 155.0 V 74" fill="none" stroke="#e3996b" stroke-width="1.35" opacity="0.8" stroke-linejoin="round"/>
+
+        <g class="blk-lift" filter="url(#blk-soft)">
+          <rect x="129.0" y="76.0" width="52" height="196" rx="12"
+                fill="url(#blk-chipWarm)" stroke="#e3996b" stroke-width="1.8"/>
+          <rect x="138.0" y="94.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.96"/>
+<rect x="138.7" y="137.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.92"/>
+<rect x="139.4" y="180.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.88"/>
+<rect x="140.1" y="223.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.84"/>
+        </g>
+        
+<path class="blk-leader" pathLength="1" d="M320 60 V 68 H 353.0 V 74" fill="none" stroke="#e3996b" stroke-width="1.35" opacity="0.8" stroke-linejoin="round"/>
+
+        <g class="blk-lift" filter="url(#blk-soft)">
+          <rect x="327.0" y="76.0" width="52" height="196" rx="12"
+                fill="url(#blk-chipWarm)" stroke="#e3996b" stroke-width="1.8"/>
+          <rect x="336.0" y="94.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.96"/>
+<rect x="336.7" y="137.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.92"/>
+<rect x="337.4" y="180.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.88"/>
+<rect x="338.1" y="223.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.84"/>
+        </g>
+        
+<path class="blk-leader" pathLength="1" d="M320 60 V 68 H 485.0 V 74" fill="none" stroke="#e3996b" stroke-width="1.35" opacity="0.8" stroke-linejoin="round"/>
+
+        <g class="blk-lift" filter="url(#blk-soft)">
+          <rect x="459.0" y="76.0" width="52" height="196" rx="12"
+                fill="url(#blk-chipWarm)" stroke="#e3996b" stroke-width="1.8"/>
+          <rect x="468.0" y="94.0" width="34.0" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.96"/>
+<rect x="468.7" y="137.0" width="32.6" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.92"/>
+<rect x="469.4" y="180.0" width="31.2" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.88"/>
+<rect x="470.1" y="223.0" width="29.8" height="31.0" rx="3.5" fill="url(#blk-barOrange)" opacity="0.84"/>
+        </g>
+        
+</svg>
