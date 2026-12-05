@@ -2,7 +2,7 @@
 
 <div data-sc-in>
   <h2 class="page-title">Curriculum Vitae</h2>
-  <p class="page-lede">Full experience, education, and publication record. For a printable copy, download the PDF below.</p>
+  <p class="page-lede">Experience, education, publications, honors, languages and skills, aligned with the downloadable CV. For a printable copy, download the PDF below.</p>
 </div>
 
 <div class="cv-actions">
@@ -17,7 +17,7 @@
       <div class="entry-title">{{ .role }}{{ if .current }}<span class="entry-current">Current</span>{{ end }}</div>
       <div class="entry-org">{{ partial "org-link.html" .org }}</div>
     </div>
-    <div class="entry-meta">{{ .start }} – {{ .end }} · {{ .location }}</div>
+    <div class="entry-meta">{{ .start }} - {{ .end }} · {{ .location }}</div>
   </div>
   <ul>
     {{ range .bullets }}<li>{{ . | markdownify }}</li>{{ end }}
@@ -36,7 +36,7 @@
       <div class="entry-title">{{ .degree }}</div>
       <div class="entry-org">{{ .org }}</div>
     </div>
-    <div class="entry-meta">{{ if .start }}{{ .start }} – {{ .end }} · {{ end }}{{ .location }}</div>
+    <div class="entry-meta">{{ if .start }}{{ .start }} - {{ .end }} · {{ end }}{{ .location }}</div>
   </div>
   <ul>
     {{ range .details }}<li>{{ . }}</li>{{ end }}
@@ -44,14 +44,32 @@
 </div>
 {{ end }}
 
-<h2>Honors &amp; Awards</h2>
+<h2>Projects</h2>
+<p class="cv-section-lede">Selected work is on the <a href="{{ "/projects/" | relURL }}">Projects</a> page, including the <a href="https://multiversecomputing.com/model-factory" target="_blank" rel="noopener">model factory</a> and its <a href="https://multiversecomputing.com/model-factory/demo" target="_blank" rel="noopener">interactive demo</a>.</p>
+
+<h2>Publications</h2>
+<p class="cv-section-lede">Selected papers from the CV. The <a href="{{ "/publications/" | relURL }}">full publication list</a> is on a separate page.</p>
+<ol class="cv-pub-list">
+  {{ range sort (where .Site.Data.publications "cvSelected" true) "cvOrder" "asc" }}
+  <li data-sc-in>
+    <div class="cv-pub-title">{{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>{{ else }}{{ .title }}{{ end }}</div>
+    <div class="cv-pub-meta">{{ .venue }}{{ with .details }}, {{ . }}{{ end }} · {{ .year }}
+      {{ with .links }}
+        {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.label }}</a>{{ end }}
+      {{ end }}
+    </div>
+  </li>
+  {{ end }}
+</ol>
+
+<h2>Honors and awards</h2>
 <ul class="award-list">
   {{ range .Site.Data.awards }}
   <li data-sc-in><span class="award-year">{{ .year }}</span><span>{{ .text }}</span></li>
   {{ end }}
 </ul>
 
-<h2>Selected Talks</h2>
+<h2>Selected talks</h2>
 <ul class="talk-list">
   {{ range .Site.Data.talks }}
   <li data-sc-in>
@@ -61,6 +79,13 @@
       <div class="talk-venue">{{ .venue }} · {{ .location }}</div>
     </span>
   </li>
+  {{ end }}
+</ul>
+
+<h2>Languages</h2>
+<ul class="award-list">
+  {{ range .Site.Data.languages }}
+  <li data-sc-in><span>{{ .name }}</span></li>
   {{ end }}
 </ul>
 

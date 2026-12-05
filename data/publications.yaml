@@ -5,6 +5,8 @@
   details: "arXiv:2608.20953"
   year: 2026
   type: "preprint"
+  cvSelected: true
+  cvOrder: 1
   highlight: true
   homeOrder: 4
   url: "https://arxiv.org/abs/2608.20953"
@@ -25,6 +27,8 @@
   details: "arXiv:2608.03796"
   year: 2026
   type: "preprint"
+  cvSelected: true
+  cvOrder: 2
   highlight: true
   homeOrder: 2
   url: "https://arxiv.org/abs/2608.03796"
@@ -47,6 +51,8 @@
   details: "arXiv:2602.00161"
   year: 2026
   type: "preprint"
+  cvSelected: true
+  cvOrder: 3
   highlight: true
   homeOrder: 3
   url: "https://arxiv.org/abs/2602.00161"
@@ -67,6 +73,8 @@
   details: "arXiv:2601.05913"
   year: 2026
   type: "preprint"
+  cvSelected: true
+  cvOrder: 4
   highlight: true
   homeOrder: 5
   url: "https://arxiv.org/abs/2601.05913"
@@ -104,6 +112,8 @@
   details: ""
   year: 2025
   type: "journal"
+  cvSelected: true
+  cvOrder: 5
   url: "https://arxiv.org/abs/2411.00143"
   image: "images/papers/2411.00143.webp"
   takeaway: "Initializes 3D neural networks with physics-based solutions to localize brain activity more accurately."

@@ -5,71 +5,43 @@
   end: "Present"
   current: true
   bullets:
-    - "Lead LLM evaluation, including frontier model evaluation, from benchmark and experimental design to release gates and failure analysis, with statistical rigor. Build evaluation infrastructure for coding agents and on-device models. Automate checkpoint scoring to guide training decisions."
-    - "Legal and multilingual evaluation and benchmarking: LLM-as-judge scoring, automated graders, and eval dataset curation and data quality."
-    - "Design and lead agentic AI coding workflows with separate planning, implementation, review and audit. Design reusable agent skills and plugins for code review, commit hygiene and sensitive-data protection. Check AI-written code with sandboxed tests and explicit scope sign-off. Build eval harnesses and contribute to an agent harness."
-    - "Work on continued pretraining (CPT) and distributed training of large mixture-of-experts LLMs, including multi-token prediction and long-context training, with multi-node GPU parallelism tuning, memory and throughput optimization, profiling, run qualification and automated experiment pipelines. Work on H200 and B300 clusters. Post-training covers SFT, RLHF, DPO, GRPO, multi-teacher distillation and model merging. Collaborated on model optimization (compression) and distillation for [HyperNova 60B](https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605) and [Pulsar 16B](https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16). Co-develop quantization-aware healing for compressed Transformer, Mamba and mixture-of-experts models, alongside PEFT. This post-training work lets smaller LLMs ship at production quality. Deliver customer-facing work."
-  tags: ["LLM Evaluation", "Frontier Model Evaluation", "Benchmark Design", "LLM-as-judge", "Legal and Multilingual Evaluation and Benchmarking", "Agent Evaluation", "Agentic AI Coding", "Harness Development", "Continued Pretraining", "Mixture-of-Experts", "Long-Context Training", "SFT", "Post-training"]
+    - "**Frontier model evaluation:** Lead benchmark and experimental design, release gates and failure analysis with statistical rigor, catching scoring errors before they pass as regressions."
+    - "**Model factory:** Lead the model evaluation part of our [model factory](https://multiversecomputing.com/model-factory), the system that runs data preparation, training and evaluation for LLM research."
+    - "**Eval tooling:** Build LLM-as-judge and automated graders, curate legal and multilingual eval and benchmark data, and build eval infra for coding agents and on-device models."
+    - "**Agentic coding:** Design and lead multi-agent workflows that separate planning, implementation, review and audit, with quality gates for AI-written code. Contribute to an agent harness."
+    - "**Training:** Work on continued pretraining (CPT) and distributed training of large mixture-of-experts LLMs. Post-training covers SFT, RLHF, DPO, GRPO, multi-teacher distillation and model merging. Collaborated on model optimization (compression) and distillation for [HyperNova 60B](https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605) and [Pulsar 16B](https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16). Co-develop quantization-aware healing and PEFT to ship smaller LLMs. Deliver customer-facing work."
+  tags: ["LLM Evaluation", "LLM-as-Judge", "Agentic Coding", "SFT", "CPT"]
 
 - role: "Machine Learning Research Scientist"
-  org: "BIFOLD (Berlin Institute for the Foundations of Learning and Data)"
-  location: "Berlin, Germany"
+  org: "BIFOLD"
+  location: "Berlin"
   start: "Oct 2022"
   end: "Nov 2025"
   bullets:
-    - "Built an interpretable distillation method that compresses large foundation models from research prototype to production, distilling them into much smaller domain experts that stay close to the original model's accuracy."
-    - "Applied the same distillation approach to histopathology foundation models at scale, cutting inference latency by 60% and memory use by 40% with minimal accuracy impact."
-    - "Built and shipped a multimodal retrieval-augmented generation system for clinical reporting, improving reporting efficiency by 15%."
-  tags: ["Foundation Models", "Efficient Inference", "Distributed Training", "SAE", "Distillation", "PEFT", "Sparsity", "Transformers"]
-
-- role: "Post-Doctoral Research Fellow"
-  org: "Machine Learning Group, Technische Universität Berlin"
-  location: "Berlin, Germany"
-  start: "Oct 2022"
-  end: "Nov 2025"
-  bullets:
-    - "Designed conditional diffusion models for biomedical inverse problems and accelerated inference with distilled consistency models, enabling near single-step sampling without quality degradation."
-    - "Developed a hybrid physics-informed neural network that learns structured spatiotemporal representations from brain signals, improving 3D localization accuracy by 12% across 500K+ time-series samples."
-    - "Organized and taught courses with 200+ participants over two years. Supervised 5+ M.Sc. and Ph.D. students."
-  tags: ["Diffusion Models", "Consistency Models", "Physics-Informed ML", "Teaching"]
+    - "Cut foundation-model size by **80%** with only **1%** accuracy loss, using subspace-based distillation on 600M+ parameter teachers."
+    - "Applied that method to histopathology models on 100M image patches, gaining **60%** speed and cutting memory by **40%**."
+    - "Shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
+  tags: ["Foundation Models", "Distillation", "PEFT", "Distributed Training", "RAG"]
 
 - role: "Applied Scientist"
-  org: "Quality in Artificial Intelligence (QAI) Labs"
-  location: "Berlin, Germany"
-  start: "Jun 2021"
-  end: "Sep 2022"
-  bullets:
-    - "Developed a Riemannian geometry-based optimization algorithm, improving neuroimaging localization accuracy by 9% compared to benchmarks; presented at NeurIPS and published in IEEE TMI (Impact Factor > 10)."
-    - "Directed development of an open-source brain inverse solutions software package with a full CI/CD pipeline, now widely adopted as a benchmark in the neuroimaging community."
-    - "Led interdisciplinary, cross-functional projects with PIs from UCSF and Inria, delivering results on time across international teams."
-  tags: ["Optimization", "Open Source", "CI/CD", "Neuroimaging"]
-
-- role: "Applied Scientist"
-  org: "Brain and Data Science Lab, Charité"
-  location: "Berlin, Germany"
+  org: "Quality in Artificial Intelligence (QAI) Labs + Charité"
+  location: "Berlin"
   start: "Feb 2019"
-  end: "May 2021"
-  bullets:
-    - "Built hierarchical Bayesian models with sparse priors for latent representation learning, enhancing robustness to noise by 20% in clinical brain signal data."
-    - "Reduced pipeline training time by 30% by engineering reproducible, distributed training workflows using PyTorch, SLURM, Hydra-Zen, and Submitit, with W&B monitoring for performance tracking in clinical studies."
-  tags: ["Bayesian Modeling", "PyTorch", "Distributed Training"]
-
-- role: "Doctoral Research Fellow"
-  org: "Machine Learning Group, Technische Universität Berlin"
-  location: "Berlin, Germany"
-  start: "Feb 2016"
   end: "Sep 2022"
   bullets:
-    - "Developed large-scale optimization algorithms for high-dimensional settings using sparse Bayesian statistics and machine learning."
-    - "Published 10+ papers in prestigious journals and conferences, and presented research at international conferences and workshops including NeurIPS and Med-NeurIPS."
-  tags: ["Bayesian Statistics", "Optimization", "Research"]
+    - "Directed an open-source benchmark toolkit ([BSI-Zoo](https://github.com/braindatalab/BSI-Zoo)) with a full CI/CD pipeline, now a community standard in neuroimaging."
+    - "Cut training time by **30%** via reproducible distributed training."
+    - "Led cross-functional projects with PIs at [UCSF](https://profiles.ucsf.edu/srikantan.nagarajan) and [Inria](https://alexandre.gramfort.net/), delivering on time across international teams."
+  tags: ["Benchmarking", "Distributed Training", "PyTorch"]
 
-- role: "Applied Scientist"
-  org: "Singapore University of Technology and Design"
-  location: "Singapore"
-  start: "Mar 2015"
-  end: "Jan 2016"
+- role: "Doctoral and Postdoctoral Research Fellow"
+  org: "Machine Learning Group, Technische Universität Berlin"
+  location: "Berlin"
+  start: "2016"
+  end: "2025"
   bullets:
-    - "Designed SOTA thermal field monitoring techniques by integrating PDEs into a compressed sensing algorithm, achieving a 10 dB improvement in reconstruction accuracy with 90% less computational complexity."
-    - "Developed a dictionary learning approach for brain classification, achieving 80% compression with no loss in accuracy."
-  tags: ["Compressed Sensing", "Signal Processing", "Dictionary Learning"]
+    - "Built provably convergent hierarchical Bayesian inference that learns noise jointly with the signal, beating leading brain imaging methods ([PhD thesis](https://doi.org/10.14279/depositonce-18490))."
+    - "Designed conditional diffusion models for inverse problems, with distilled consistency models for near single-step sampling."
+    - "Published [**10+ papers**](https://drive.google.com/file/d/1bK2rpEE4AHJcILjfK-MueJDCr-tBhC7a/view?usp=sharing) incl. [NeurIPS](https://nips.cc/virtual/2021/poster/26345), Med-NeurIPS, [NeuroImage](https://doi.org/10.1016/j.neuroimage.2020.117411) and [IEEE TMI](https://doi.org/10.1109/TMI.2022.3224085); presented at [international conferences](https://drive.google.com/file/d/1gUcIy36U6fNp1NoSLvXET-CaQrEqr_I-/view?usp=sharing)."
+    - "Mentored **5+** graduate students; ran ML courses for **400+** people."
+  tags: ["Diffusion Models", "Optimization", "Bayesian ML", "Mentoring"]

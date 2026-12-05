@@ -721,6 +721,18 @@ main { padding: 3rem 0 5rem; }
 
 /* ---------- CV page ---------- */
 .cv-actions { margin-bottom: 2.4rem; }
+
+.cv-section-lede {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  margin: -0.4rem 0 1.2rem;
+  max-width: 62ch;
+}
+.cv-pub-list { margin: 0 0 2rem; padding-left: 1.2rem; }
+.cv-pub-list li { margin: 0 0 0.9rem; }
+.cv-pub-title { font-weight: 600; }
+.cv-pub-meta { color: var(--text-muted); font-size: 0.9rem; margin-top: 0.15rem; }
+
 .btn {
   display: inline-flex;
   align-items: center;
