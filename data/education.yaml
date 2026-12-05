@@ -1,10 +1,10 @@
-- degree: "Ph.D. in Computer Science and ML"
+- degree: "Ph.D. in Computer Science and Machine Learning"
   org: "Technische Universität Berlin"
-  location: "Berlin"
+  location: "Berlin, Germany"
   start: "Feb 2016"
   end: "2022"
   details:
     - "Distinction / summa cum laude"
     - "Started February 2016, finished 2022"
     - "Thesis: \"Advances in Hierarchical Bayesian Learning with Applications to Neuroimaging\""
-    - "Supervisors: Klaus-Robert Müller and Stefan Haufe"
+    - "Supervisors: Prof. Dr. Klaus-Robert Müller and Prof. Dr. Stefan Haufe"
