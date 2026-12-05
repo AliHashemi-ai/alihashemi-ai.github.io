@@ -5,10 +5,24 @@
   <p class="page-lede">Applied and production work in LLM evaluation, agentic AI coding, and post training, from research prototype to shipped system.</p>
 </div>
 
-<div class="project-grid">
-  {{ range .Site.Data.projects }}
-  {{ partial "project-card.html" . }}
-  {{ end }}
-</div>
+<nav class="jump-links" aria-label="Project groups">
+  {{ range .Site.Data.projects.groups }}<a class="chip" href="#{{ .id }}">{{ .title }}</a>{{ end }}
+</nav>
+
+{{ partial "featured-project.html" (dict "project" .Site.Data.projects.featured) }}
+
+{{ range .Site.Data.projects.groups }}
+<section class="project-group" id="{{ .id }}">
+  <div class="group-head" data-sc-in>
+    <h2>{{ .title }}</h2>
+    <p class="group-lede">{{ .lede }}</p>
+  </div>
+  <div class="project-grid">
+    {{ range .items }}
+    {{ partial "project-card.html" . }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}
 
 {{ end }}

@@ -1,0 +1,39 @@
+{{ $f := .project }}
+{{ $compact := .compact | default false }}
+<section class="featured-project{{ if $compact }} featured-compact{{ end }}" data-sc-in>
+  <div class="featured-visual" aria-hidden="true">
+    <svg class="featured-pipeline" viewBox="0 0 360 120" width="360" height="120" focusable="false">
+      <g class="pipeline-node">
+        <rect x="8" y="36" width="84" height="48" rx="8"></rect>
+        <text x="50" y="65" text-anchor="middle">Data</text>
+      </g>
+      <g class="pipeline-node">
+        <rect x="138" y="36" width="84" height="48" rx="8"></rect>
+        <text x="180" y="65" text-anchor="middle">Training</text>
+      </g>
+      <g class="pipeline-node">
+        <rect x="268" y="36" width="84" height="48" rx="8"></rect>
+        <text x="310" y="65" text-anchor="middle">Evaluation</text>
+      </g>
+      <path class="pipeline-arrow" d="M92 60 H138 M222 60 H268"></path>
+      <path class="pipeline-arrow" d="M310 84 V104 H50 V84"></path>
+    </svg>
+  </div>
+  <div class="featured-body">
+    <div class="project-head">
+      <div class="project-label">Featured project</div>
+      <div class="project-metric">{{ $f.metric }}</div>
+    </div>
+    <h3 class="project-title">{{ $f.title }}</h3>
+    <div class="project-meta">{{ partial "org-link.html" $f.org }} · {{ $f.period }}</div>
+    <p class="project-desc">{{ $f.description }}</p>
+    <div class="entry-tags">
+      {{ range $f.tags }}<span class="chip">{{ . }}</span>{{ end }}
+    </div>
+    <div class="featured-actions">
+      {{ range $i, $l := $f.links }}
+      <a class="featured-link {{ if eq $i 0 }}featured-primary{{ else }}featured-secondary{{ end }}" href="{{ $l.url }}" target="_blank" rel="noopener">{{ $l.label }} <span aria-hidden="true">↗</span></a>
+      {{ end }}
+    </div>
+  </div>
+</section>
