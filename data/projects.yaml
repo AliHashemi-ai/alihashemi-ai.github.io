@@ -14,15 +14,23 @@ featured:
 groups:
   - id: "evaluation"
     title: "Evaluation"
-    lede: "Making model quality measurable, reproducible and ready to gate a release."
+    lede: "Making model and coding agent quality measurable, reproducible and ready to gate a release."
     items:
-      - title: "LLM Evaluation Platform"
+      - title: "Benchmarks and Release Gates"
         org: "Multiverse Computing"
         period: "2025 – Present"
-        metric: "Benchmarks, regression tests and checkpoint scoring"
-        description: "Lead cross-functional LLM evaluation on a shared platform, from benchmark design to release gates. Benchmarks are reproduced independently, scoring errors are caught before they pass as model regressions, and training checkpoints are scored automatically."
-        tags: ["LLM Evaluation", "lm-eval", "Reproducibility"]
-        image: "images/projects/llm-eval-platform.webp"
+        metric: "Frontier, legal, multilingual and on-device evaluation"
+        description: "Lead LLM evaluation from benchmark design to release gates, for frontier, legal, multilingual and on-device models. Build LLM-as-judge scoring and automated graders, and score training checkpoints automatically so scoring errors are caught before they pass as regressions."
+        tags: ["LLM Evaluation", "LLM-as-judge", "Reproducibility"]
+        image: "images/projects/benchmarks-release-gates.webp"
+
+      - title: "Coding Agent Evaluation"
+        org: "Multiverse Computing"
+        period: "2025 – Present"
+        metric: "Hidden tests and quality gates"
+        description: "Design and lead coding agent workflows that separate planning, implementation, review and audit. Evaluate them on real tasks with tests hidden from the agents, and check whether an agent disabled or deleted a test to make its changes pass."
+        tags: ["Agent Evaluation", "Quality Gates", "Harness Development"]
+        image: "images/projects/coding-agent-eval.webp"
 
   - id: "compression"
     title: "Distillation and Compression"
