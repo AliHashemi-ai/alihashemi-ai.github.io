@@ -42,7 +42,7 @@ groups:
         metric: "Quality healing after model compression"
         description: "Develop knowledge distillation and quantization-aware healing for compressed Transformer, Mamba and mixture-of-experts models. These post-training healing methods restore quality so smaller LLMs can ship. Compression also includes removing redundant transformer blocks, framed as constrained binary optimization."
         tags: ["LLM Compression", "Distillation", "Block Removal", "Megatron"]
-        image: "images/projects/llm-compression.webp"
+        image: "images/projects/compression-healing.webp"
         links:
           - label: "Healing paper"
             url: "https://arxiv.org/abs/2608.20953"
@@ -65,7 +65,7 @@ groups:
         metric: "Constrained binary optimization"
         description: "Compress LLMs by removing redundant transformer blocks. Which blocks to remove is framed as a constrained binary optimization problem, which finds strong configurations beyond deleting consecutive regions."
         tags: ["LLM Compression", "Block Removal", "Optimization"]
-        image: "images/papers/2602.00161.webp"
+        image: "images/projects/block-removal-cover.webp"
         links:
           - label: "Paper"
             url: "https://arxiv.org/abs/2602.00161"
@@ -80,7 +80,7 @@ groups:
         metric: "Compact domain experts"
         description: "Designed and shipped an interpretable distillation method that takes large foundation models from research prototype to a reproducible production pipeline, distilling them into much smaller domain experts that stay close to the original model's accuracy."
         tags: ["PyTorch", "Distillation", "Sparse Autoencoders"]
-        image: "images/projects/foundation-distill.webp"
+        image: "images/projects/foundation-distill-cover.webp"
         links:
           - label: "Paper"
             url: "https://arxiv.org/abs/2601.05913"
@@ -95,7 +95,7 @@ groups:
         metric: "60% faster · 40% less memory"
         description: "Applied the same distillation approach to gigapixel-scale histopathology models, cutting inference latency and memory use with minimal accuracy impact."
         tags: ["Computer Vision", "Efficient Inference", "Distributed Training"]
-        image: "images/projects/histopathology.webp"
+        image: "images/projects/histopathology-cover.webp"
 
   - id: "releases"
     title: "Model Releases"

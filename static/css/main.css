@@ -405,6 +405,14 @@ main { padding: 3rem 0 5rem; }
 }
 .project-meta { color: var(--text-muted); font-size: 0.82rem; margin-bottom: 0.5rem; }
 .project-desc { font-size: 0.93rem; margin-bottom: 0.7rem; flex: 1; }
+/* Designed project covers fill the media frame, with no paper-style pad. */
+.project-card .card-media {
+  background: #163145;
+}
+.project-card .card-media img {
+  padding: 0;
+  object-fit: cover;
+}
 .project-card .entry-tags { margin-top: 0; }
 
 @media (max-width: 700px) {
