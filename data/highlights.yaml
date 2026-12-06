@@ -2,7 +2,7 @@
 # Keep each focus line to about 14 words so the cards can be scanned in seconds.
 proof:
   - value: "Lead"
-    label: "technical lead of a cross-department LLM evaluation platform"
+    label: "of the evaluation part of the model factory"
   - value: "10+"
     label: "papers, including NeurIPS and IEEE TMI"
   - value: "Ph.D."
@@ -14,6 +14,6 @@ focus:
   - title: "Agentic AI coding"
     text: "Design and lead multi-agent workflows, with quality gates for AI-written code."
   - title: "Post-training"
-    text: "SFT, RLHF, DPO, GRPO. Collaborated on compression and evaluation for HyperNova and Pulsar."
+    text: "Compression, then healing with SFT, then RL (RLHF, GRPO). Collaborated on compression and evaluation for HyperNova and Pulsar."
   - title: "Distributed training at scale"
-    text: "Continued pretraining of large mixture-of-experts LLMs, multi-node on H200 and B300 clusters."
+    text: "Pretraining of large mixture-of-experts LLMs on clusters of hundreds of H200 and B300 GPUs."

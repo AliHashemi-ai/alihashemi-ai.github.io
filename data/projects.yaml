@@ -4,7 +4,7 @@ featured:
   org: "Multiverse Computing"
   period: "2026"
   metric: "Public post and interactive demo"
-  description: "Contributed to one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
+  description: "Lead the evaluation part of one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
   tags: ["LLM Research", "Evaluation", "Agentic Workflows"]
   links:
     - label: "Try the interactive demo"
@@ -19,7 +19,7 @@ groups:
     items:
       - title: "Benchmarks and Release Gates"
         org: "Multiverse Computing"
-        period: "2025 – Present"
+        period: "2025 - Present"
         metric: "Frontier, legal, multilingual and on-device evaluation"
         description: "Lead LLM evaluation from benchmark design to release gates, for frontier, legal, multilingual and on-device models. Build LLM-as-judge scoring and automated graders, and score training checkpoints automatically so scoring errors are caught before they pass as regressions."
         tags: ["LLM Evaluation", "LLM-as-judge", "Reproducibility"]
@@ -28,7 +28,7 @@ groups:
 
       - title: "Coding Agent Evaluation"
         org: "Multiverse Computing"
-        period: "2025 – Present"
+        period: "2025 - Present"
         metric: "Hidden tests and quality gates"
         description: "Design and lead coding agent workflows that separate planning, implementation, review and audit. Evaluate them on real tasks with tests hidden from the agents, and check whether an agent disabled or deleted a test to make its changes pass."
         tags: ["Agent Evaluation", "Quality Gates", "Harness Development"]
@@ -41,7 +41,7 @@ groups:
     items:
       - title: "LLM Compression & Distillation"
         org: "Multiverse Computing"
-        period: "2025 – Present"
+        period: "2025 - Present"
         metric: "Quality healing after model compression"
         description: "Develop knowledge distillation and quantization-aware healing for compressed Transformer, Mamba and mixture-of-experts models. These post-training healing methods restore quality so smaller LLMs can ship. Compression also includes removing redundant transformer blocks, framed as constrained binary optimization."
         tags: ["LLM Compression", "Distillation", "Block Removal", "Megatron"]
@@ -81,9 +81,9 @@ groups:
 
       - title: "Foundation Model Distillation"
         org: "BIFOLD"
-        period: "2022 – 2025"
+        period: "2022 - 2025"
         metric: "Compact domain experts"
-        description: "Designed and shipped an interpretable distillation method that takes large foundation models from research prototype to a reproducible production pipeline, distilling them into much smaller domain experts that stay close to the original model's accuracy."
+        description: "Developed an interpretable distillation method that turns large foundation models into much smaller domain experts that stay close to the original model's accuracy."
         tags: ["PyTorch", "Distillation", "Sparse Autoencoders"]
         image: "images/projects/foundation-distill-cover.webp"
         cover: "foundation-distill"
@@ -97,8 +97,8 @@ groups:
 
       - title: "Histopathology Foundation Models"
         org: "BIFOLD"
-        period: "2023 – 2025"
-        metric: "60% faster · 40% less memory"
+        period: "2023 - 2025"
+        metric: "60% lower latency · 40% less memory"
         description: "Applied the same distillation approach to gigapixel-scale histopathology models, cutting inference latency and memory use with minimal accuracy impact."
         tags: ["Computer Vision", "Efficient Inference", "Distributed Training"]
         image: "images/projects/histopathology-cover.webp"
@@ -121,9 +121,9 @@ groups:
             url: "https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605"
           - label: "Pulsar model"
             url: "https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16"
-          - label: "HyperNova paper"
+          - label: "Healing paper"
             url: "https://arxiv.org/abs/2608.20953"
-          - label: "HyperNova paper on HF"
+          - label: "Healing paper on HF"
             url: "https://huggingface.co/papers/2608.20953"
 
   - id: "applied"
@@ -132,16 +132,16 @@ groups:
     items:
       - title: "Multimodal Clinical RAG System"
         org: "BIFOLD"
-        period: "2024 – 2025"
+        period: "2024 - 2025"
         metric: "+15% reporting efficiency"
-        description: "Built and shipped a production retrieval-augmented generation pipeline for clinical reporting, serving multimodal models at low latency and improving reporting efficiency by 15%."
+        description: "Shipped a multimodal retrieval-augmented generation (RAG) system for clinical reporting, improving reporting efficiency by 15%."
         tags: ["RAG", "vLLM", "TensorRT", "PEFT"]
         image: "images/projects/clinical-rag.webp"
         cover: "clinical-rag"
 
       - title: "Open-Source Neuroimaging Toolkit"
         org: "QAI Labs"
-        period: "2021 – 2022"
+        period: "2021 - 2022"
         metric: "Community benchmark"
         description: "Directed development of an open-source brain-imaging software package with a full CI/CD pipeline, now widely adopted as a benchmark in the neuroimaging community."
         tags: ["Open Source", "CI/CD", "Docker"]

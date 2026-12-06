@@ -95,7 +95,7 @@
   <div>
     <h4>{{ .category }}</h4>
     <div class="entry-tags">
-      {{ range .items }}<span class="chip">{{ . }}</span>{{ end }}
+      {{ range .items }}{{ if reflect.IsMap . }}<a class="chip" href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a>{{ else }}<span class="chip">{{ . }}</span>{{ end }}{{ end }}
     </div>
   </div>
   {{ end }}

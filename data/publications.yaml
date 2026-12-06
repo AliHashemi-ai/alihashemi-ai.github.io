@@ -112,8 +112,6 @@
   details: ""
   year: 2025
   type: "journal"
-  cvSelected: true
-  cvOrder: 5
   url: "https://arxiv.org/abs/2411.00143"
   image: "images/papers/2411.00143.webp"
   takeaway: "Initializes 3D neural networks with physics-based solutions to localize brain activity more accurately."
@@ -141,7 +139,7 @@
   authors: "<strong>A. Hashemi</strong>, C. Cai, Y. Gao, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
   venue: "IEEE Transactions on Medical Imaging"
   venueShort: "IEEE TMI"
-  details: "Vol. 43(2), pp. 610–624"
+  details: "Vol. 43(2), pp. 610-624"
   year: 2024
   type: "journal"
   url: "https://doi.org/10.1109/TMI.2022.3224085"
@@ -155,7 +153,7 @@
   authors: "C. Cai, Y. Long, S. Ghosh, <strong>A. Hashemi</strong>, Y. Gao, M. Diwakar, S. Haufe, K. Sekihara, W. Wu, S. S. Nagarajan"
   venue: "IEEE Transactions on Medical Imaging"
   venueShort: "IEEE TMI"
-  details: "Vol. 42, pp. 2502–2512"
+  details: "Vol. 42, pp. 2502-2512"
   year: 2023
   type: "journal"
   url: "https://doi.org/10.1109/TMI.2023.3256963"
@@ -169,7 +167,7 @@
   authors: "C. Cai, H. Kang, <strong>A. Hashemi</strong>, D. Chen, Y. Gao, M. Diwakar, S. Haufe, K. Sekihara, W. Wu, S. S. Nagarajan"
   venue: "IEEE Transactions on Medical Imaging"
   venueShort: "IEEE TMI"
-  details: "Vol. 42(3), pp. 762–773"
+  details: "Vol. 42(3), pp. 762-773"
   year: 2023
   type: "journal"
   url: "https://doi.org/10.1109/TMI.2022.3218074"
@@ -207,9 +205,11 @@
   authors: "<strong>A. Hashemi</strong>, Y. Gao, C. Cai, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
   venue: "Advances in Neural Information Processing Systems (NeurIPS)"
   venueShort: "NeurIPS"
-  details: "Vol. 34, pp. 24855–24870"
+  details: "Vol. 34, pp. 24855-24870"
   year: 2021
   type: "conference"
+  cvSelected: true
+  cvOrder: 5
   highlight: true
   homeOrder: 1
   url: "https://nips.cc/virtual/2021/poster/26345"
@@ -261,7 +261,7 @@
   authors: "<strong>A. Hashemi</strong>, A. Flinth, G. Kutyniok"
   venue: "In C. Chen (Ed.), Compressive Sensing of Earth Observations, CRC Press"
   venueShort: "Book Chapter"
-  details: "pp. 1–32"
+  details: "pp. 1-32"
   year: 2017
   type: "book"
   image: "images/papers/book2017.webp"

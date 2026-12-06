@@ -9,8 +9,8 @@
     - "**Model factory:** Lead the model evaluation part of the [model factory](https://multiversecomputing.com/model-factory) ([interactive demo](https://multiversecomputing.com/model-factory/demo)), the system that runs data preparation, training and evaluation for LLM research."
     - "**Eval tooling:** Build LLM-as-judge and automated graders, curate legal and multilingual eval and benchmark data, and build eval infra for coding agents and on-device models."
     - "**Agentic coding:** Design and lead multi-agent workflows that separate planning, implementation, review and audit, with quality gates, sandboxed tests and an agent harness for AI-written code."
-    - "**Training:** Work on continued pretraining (CPT) and distributed training of large mixture-of-experts LLMs on H200 and B300 clusters. Post-training covers SFT, RLHF, DPO and GRPO. Collaborated on compression and evaluation for [HyperNova 60B](https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605) and [Pulsar 16B](https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16), and co-develop quantization-aware healing and PEFT so smaller LLMs can ship. Deliver customer-facing work."
-  tags: ["LLM Evaluation", "Frontier Model Evaluation", "Benchmark Design", "LLM-as-judge", "Legal and Multilingual Evaluation and Benchmarking", "Agent Evaluation", "Agentic AI Coding", "Harness Development", "Continued Pretraining", "Mixture-of-Experts", "Long-Context Training", "SFT", "Post-training"]
+    - "**Training:** Work on pretraining and distributed training of large mixture-of-experts LLMs on H200 and B300 clusters. Post-training covers SFT, RLHF, DPO, GRPO, multi-teacher distillation and model merging. Collaborated on compression and evaluation for [HyperNova 60B](https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605) and [Pulsar 16B](https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16). Co-develop quantization-aware healing and PEFT so smaller LLMs can ship. Deliver customer-facing work."
+  tags: ["LLM Evaluation", "Frontier Model Evaluation", "Benchmark Design", "LLM-as-judge", "Legal and Multilingual Evaluation and Benchmarking", "Agent Evaluation", "Agentic AI Coding", "Harness Development", "Pretraining", "Mixture-of-Experts", "Long-Context Training", "SFT", "Post-training"]
 
 - role: "Machine Learning Research Scientist"
   org: "BIFOLD"
@@ -20,10 +20,10 @@
   bullets:
     - "Developed subspace-based knowledge distillation for foundation models, using explainable AI to reduce overfitting and spurious correlations, distilling large models into much smaller domain experts that stay close to the original model's accuracy."
     - "Applied the same distillation approach to histopathology foundation models on 100M image patches, cutting inference latency by **60%** and memory use by **40%** with minimal accuracy impact."
-    - "Led BSI-Zoo, an open-source toolkit for benchmarking brain source imaging methods, and shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
+    - "Shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
   tags: ["Foundation Models", "Distillation", "Efficient Inference", "RAG", "PEFT", "Distributed Training"]
 
-- role: "Post-Doctoral Research Fellow"
+- role: "Postdoctoral Research Fellow"
   org: "Machine Learning Group, Technische Universität Berlin"
   location: "Berlin, Germany"
   start: "Oct 2022"
@@ -31,7 +31,7 @@
   bullets:
     - "Designed conditional diffusion models for biomedical inverse problems and accelerated inference with distilled consistency models, enabling near single-step sampling without quality degradation."
     - "Developed a hybrid physics-informed neural network that learns structured spatiotemporal representations from brain signals, improving 3D localization accuracy by **12%** across 500K+ time-series samples."
-    - "Organized and taught courses with **200+** participants over two years. Supervised **5+** M.Sc. and Ph.D. students."
+    - "Organized and taught courses with **400+** participants over two years. Supervised **5+** M.Sc. and Ph.D. students."
   tags: ["Diffusion Models", "Consistency Models", "Physics-Informed ML", "Teaching"]
 
 - role: "Applied Scientist"
