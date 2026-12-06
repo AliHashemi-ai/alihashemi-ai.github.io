@@ -26,13 +26,18 @@
     and designs agentic AI coding workflows with quality gates for AI-written code.
   </p>
   <p class="bio">
-    He also works on continued pretraining and distributed training of large
-    mixture-of-experts LLMs on H200 and B300 clusters, and on post-training from
-    SFT to GRPO. He collaborated on compression and evaluation for
+    He also works on continued pretraining of large mixture-of-experts LLMs on
+    H200 and B300 clusters, tuning how training is distributed across GPUs and
+    nodes through tensor, pipeline, expert and context parallelism. He uses
+    profiling traces to find memory and throughput bottlenecks in long-context
+    runs. Post-training covers supervised fine-tuning (SFT), RLHF, DPO, GRPO,
+    multi-teacher distillation and model merging. He collaborated on compression
+    and evaluation for
     <a href="https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605" target="_blank" rel="noopener">HyperNova&nbsp;60B</a>
     and
     <a href="https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16" target="_blank" rel="noopener">Pulsar&nbsp;16B</a>,
-    and co-develops quantization-aware healing so compressed models reach production quality.
+    and co-develops quantization-aware healing and parameter-efficient fine-tuning
+    so compressed models recover quality and can ship.
   </p>
   <p class="bio">
     Previously at
