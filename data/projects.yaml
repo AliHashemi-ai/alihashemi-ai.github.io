@@ -1,35 +1,35 @@
+# Featured projects, in display order, on the homepage (Selected Projects) and on /projects/.
+# The reading list knowledge graph leads; Model Factory follows.
 featured:
-  title: "Model Factory"
-  cover: "model-factory"
-  org: "Multiverse Computing"
-  period: "2026"
-  metric: "Public post and interactive demo"
-  description: "Lead the evaluation part of one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
-  tags: ["LLM Research", "Evaluation", "Agentic Workflows"]
-  links:
-    - label: "Try the interactive demo"
-      url: "https://multiversecomputing.com/model-factory/demo"
-    - label: "Read the post"
-      url: "https://multiversecomputing.com/model-factory"
+  - title: "Awesome LLM Engineering"
+    label: "Open-source project"
+    org: "Reading list and knowledge graph"
+    period: "2026"
+    metric: "391 resources · 12 topics"
+    image: "images/projects/reading-list-graph.webp"
+    imageAlt: "The interactive knowledge graph of the Awesome LLM Engineering reading list: 12 topics and 391 resources, linked by the methods, tools and labs they share"
+    description: "An interactive knowledge graph of 391 curated LLM engineering resources across 12 topics, linked by the methods, tools and labs they share."
+    tags: ["Knowledge Graph", "LLM Engineering", "Open Source"]
+    links:
+      - label: "Open the interactive graph"
+        url: "https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"
+      - label: "Explorer"
+        url: "https://alihashemi-ai.github.io/awesome-llm-engineering/"
+      - label: "GitHub repo"
+        url: "https://github.com/AliHashemi-ai/awesome-llm-engineering"
 
-# Shown right after the featured project, on the homepage and on /projects/.
-spotlight:
-  title: "Awesome LLM Engineering"
-  label: "Open-source project"
-  org: "Reading list and knowledge graph"
-  period: "2026"
-  metric: "391 resources · 12 topics"
-  image: "images/projects/reading-list-graph.webp"
-  imageAlt: "The interactive knowledge graph of the Awesome LLM Engineering reading list: 12 topics and 391 resources, linked by the methods, tools and labs they share"
-  description: "An interactive knowledge graph of 391 curated LLM engineering resources across 12 topics, linked by the methods, tools and labs they share."
-  tags: ["Knowledge Graph", "LLM Engineering", "Open Source"]
-  links:
-    - label: "Open the interactive graph"
-      url: "https://alihashemi-ai.github.io/awesome-llm-engineering/graph.html"
-    - label: "Explorer"
-      url: "https://alihashemi-ai.github.io/awesome-llm-engineering/"
-    - label: "GitHub repo"
-      url: "https://github.com/AliHashemi-ai/awesome-llm-engineering"
+  - title: "Model Factory"
+    cover: "model-factory"
+    org: "Multiverse Computing"
+    period: "2026"
+    metric: "Public post and interactive demo"
+    description: "Lead the evaluation part of one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
+    tags: ["LLM Research", "Evaluation", "Agentic Workflows"]
+    links:
+      - label: "Try the interactive demo"
+        url: "https://multiversecomputing.com/model-factory/demo"
+      - label: "Read the post"
+        url: "https://multiversecomputing.com/model-factory"
 
 groups:
   - id: "evaluation"

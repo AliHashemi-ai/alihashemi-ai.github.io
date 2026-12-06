@@ -1015,7 +1015,9 @@ html { scroll-padding-top: 6rem; }
 
 /* Featured project with a screenshot (the reading list knowledge graph): the image links to the live page. */
 .featured-visual.featured-shot { position: relative; display: block; padding: 0; background: #101216; border-bottom: 1px solid var(--border); overflow: hidden; }
-.featured-shot img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; transition: transform 0.6s var(--sc-ease-out); }
+/* Same frame as the Model Factory cover (viewBox 640 x 227), capped at 560px wide in the compact homepage card, so both banners have the same height. */
+.featured-shot img { width: 100%; height: auto; aspect-ratio: 640 / 227; object-fit: contain; margin-inline: auto; transition: transform 0.6s var(--sc-ease-out); }
+.featured-compact .featured-shot img { width: min(560px, 100%); }
 .featured-project:hover .featured-shot img, .featured-shot:focus-visible img { transform: scale(1.025); }
 .featured-shot:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .shot-badge {
@@ -1023,5 +1025,5 @@ html { scroll-padding-top: 6rem; }
   background: rgba(16, 18, 22, 0.72); color: #e7e9ec; border: 1px solid rgba(127, 184, 218, 0.45);
   font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; backdrop-filter: blur(4px);
 }
+@media (max-width: 480px) { .shot-badge { left: 0.5rem; top: 0.5rem; padding: 0.15rem 0.45rem; font-size: 0.6rem; } }
 @media (prefers-reduced-motion: reduce) { .featured-shot img { transition: none; } }
-

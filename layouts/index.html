@@ -78,8 +78,7 @@
   <h2>Selected Projects</h2>
   <a class="see-all" href="{{ "/projects/" | relURL }}">All projects →</a>
 </div>
-{{ partial "featured-project.html" (dict "project" .Site.Data.projects.featured "compact" true) }}
-{{ with .Site.Data.projects.spotlight }}{{ partial "featured-project.html" (dict "project" . "compact" true) }}{{ end }}
+{{ range .Site.Data.projects.featured }}{{ partial "featured-project.html" (dict "project" . "compact" true) }}{{ end }}
 <div class="project-grid">
   {{ range .Site.Data.projects.groups }}
   {{ if in (slice "evaluation" "compression" "releases") .id }}
