@@ -10,6 +10,7 @@
 </nav>
 
 {{ partial "featured-project.html" (dict "project" .Site.Data.projects.featured) }}
+{{ with .Site.Data.projects.spotlight }}{{ partial "featured-project.html" (dict "project" .) }}{{ end }}
 
 {{ range .Site.Data.projects.groups }}
 <section class="project-group" id="{{ .id }}">

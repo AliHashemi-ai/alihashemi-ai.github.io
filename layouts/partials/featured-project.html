@@ -3,6 +3,12 @@
 <section class="featured-project{{ if $compact }} featured-compact{{ end }}" data-sc-in>
   {{ $svg := "" }}
   {{ with $f.cover }}{{ with resources.Get (printf "covers/%s.svg" .) }}{{ $svg = . }}{{ end }}{{ end }}
+  {{ if $f.image }}
+  <a class="featured-visual featured-shot" href="{{ (index $f.links 0).url }}" target="_blank" rel="noopener" aria-label="{{ (index $f.links 0).label }}">
+    <img src="{{ $f.image | relURL }}" alt="{{ $f.imageAlt | default $f.title }}" width="1280" height="800" loading="lazy" decoding="async">
+    <span class="shot-badge" aria-hidden="true">Interactive</span>
+  </a>
+  {{ else }}
   <div class="featured-visual{{ if $svg }} featured-cover{{ end }}" aria-hidden="true">
     {{ if $svg }}
     {{ $svg.Content | safeHTML }}
@@ -25,9 +31,10 @@
     </svg>
     {{ end }}
   </div>
+  {{ end }}
   <div class="featured-body">
     <div class="project-head">
-      <div class="project-label">Featured project</div>
+      <div class="project-label">{{ $f.label | default "Featured project" }}</div>
       <div class="project-metric">{{ $f.metric }}</div>
     </div>
     <h3 class="project-title">{{ $f.title }}</h3>
