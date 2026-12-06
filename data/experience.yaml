@@ -20,8 +20,7 @@
   bullets:
     - "Developed subspace-based knowledge distillation for foundation models, using explainable AI to reduce overfitting and spurious correlations, distilling large models into much smaller domain experts that stay close to the original model's accuracy."
     - "Applied the same distillation approach to histopathology foundation models on 100M image patches, cutting inference latency by **60%** and memory use by **40%** with minimal accuracy impact."
-    - "Adapted foundation models with parameter-efficient fine-tuning and continual learning."
-    - "Shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
+    - "Led BSI-Zoo, an open-source toolkit for benchmarking brain source imaging methods, and shipped a multimodal RAG system for clinical reporting, improving reporting efficiency by **15%**."
   tags: ["Foundation Models", "Distillation", "Efficient Inference", "RAG", "PEFT", "Distributed Training"]
 
 - role: "Post-Doctoral Research Fellow"
