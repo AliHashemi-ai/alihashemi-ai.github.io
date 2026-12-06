@@ -155,6 +155,58 @@
     - label: "Preprint"
       url: "https://doi.org/10.1101/2021.11.28.470264"
 
+- title: "Benchmarking M/EEG inverse solutions to noise level misspecifications"
+  authors: "A. Negi, S. Haufe, A. Gramfort, <strong>A. Hashemi</strong>"
+  venue: "30th Annual Meeting of the Organization for Human Brain Mapping (OHBM)"
+  venueShort: "OHBM"
+  details: ""
+  year: 2024
+  type: "conference"
+  image: "images/papers/ohbm2024.webp"
+  takeaway: "Benchmarks how M/EEG inverse solutions behave when the noise level is misspecified."
+
+- title: "Joint Hierarchical Bayesian Learning of Sources and Noise for M/EEG Brain Source Imaging"
+  authors: "<strong>A. Hashemi</strong>, C. Cai, Y. Gao, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
+  venue: "Neural Traces: Advanced M/EEG Methods and Clinical Applications Workshop"
+  venueShort: "Neural Traces"
+  details: "pp. 24-27"
+  year: 2024
+  type: "workshop"
+  url: "https://doi.org/10.14279/depositonce-21073"
+  image: "images/papers/nt2024-joint.webp"
+  takeaway: "Joint hierarchical Bayesian learning of sources and noise under different noise covariance structures."
+  links:
+    - label: "Abstracts"
+      url: "https://doi.org/10.14279/depositonce-21073"
+
+- title: "Investigating the effect of noise-level misspecification in M/EEG inverse solutions"
+  authors: "A. Negi, S. Haufe, A. Gramfort, <strong>A. Hashemi</strong>"
+  venue: "Neural Traces: Advanced M/EEG Methods and Clinical Applications Workshop"
+  venueShort: "Neural Traces"
+  details: "pp. 64-66"
+  year: 2024
+  type: "workshop"
+  url: "https://doi.org/10.14279/depositonce-21073"
+  image: "images/papers/nt2024-negi.webp"
+  takeaway: "Studies how misspecifying the noise level affects M/EEG inverse solutions, using the BSI-Zoo."
+  links:
+    - label: "Abstracts"
+      url: "https://doi.org/10.14279/depositonce-21073"
+
+- title: "Enhancing Brain Source Reconstruction Through Pseudo-Inverse Initialization and 3D Neural Networks"
+  authors: "M. Morik, <strong>A. Hashemi</strong>, K.-R. Müller, S. Haufe, S. Nakajima"
+  venue: "Neural Traces: Advanced M/EEG Methods and Clinical Applications Workshop"
+  venueShort: "Neural Traces"
+  details: "pp. 28-30"
+  year: 2024
+  type: "workshop"
+  url: "https://doi.org/10.14279/depositonce-21073"
+  image: "images/papers/nt2024-morik.webp"
+  takeaway: "Initializes 3D neural networks with a pseudo-inverse solution to reconstruct brain sources."
+  links:
+    - label: "Abstracts"
+      url: "https://doi.org/10.14279/depositonce-21073"
+
 - title: "Bayesian adaptive beamformer for robust electromagnetic brain imaging of correlated sources in high spatial resolution"
   authors: "C. Cai, Y. Long, S. Ghosh, <strong>A. Hashemi</strong>, Y. Gao, M. Diwakar, S. Haufe, K. Sekihara, W. Wu, S. S. Nagarajan"
   venue: "IEEE Transactions on Medical Imaging"
@@ -198,6 +250,20 @@
       url: "https://doi.org/10.1109/ISBI53787.2023.10230330"
     - label: "Preprint"
       url: "https://doi.org/10.1101/2023.03.19.533348"
+
+- title: "Benchmarking M/EEG inverse solutions to noise level misspecifications"
+  authors: "A. Negi, S. Haufe, A. Gramfort, <strong>A. Hashemi</strong>"
+  venue: "Bernstein Conference"
+  venueShort: "Bernstein"
+  details: ""
+  year: 2023
+  type: "conference"
+  url: "https://doi.org/10.12751/nncn.bc2023.206"
+  image: "images/papers/bernstein2023.webp"
+  takeaway: "Benchmarks how M/EEG inverse solutions behave when the noise level is misspecified."
+  links:
+    - label: "Abstract"
+      url: "https://doi.org/10.12751/nncn.bc2023.206"
 
 - title: "Empirical Bayesian localization of event-related time-frequency neural activity dynamics"
   authors: "C. Cai, L. Hinkley, Y. Gao, <strong>A. Hashemi</strong>, S. Haufe, K. Sekihara, S. S. Nagarajan"
@@ -276,6 +342,20 @@
       url: "https://doi.org/10.1016/j.neuroimage.2020.117411"
     - label: "Preprint"
       url: "https://doi.org/10.1101/2020.08.07.241943"
+
+- title: "Novel Techniques for Noise Estimation in Electromagnetic Brain Source Imaging"
+  authors: "<strong>A. Hashemi</strong>, C. Cai, Y. Gao, S. Ghosh, K.-R. Müller, S. Nagarajan, S. Haufe"
+  venue: "International Journal of Bioelectromagnetism"
+  venueShort: "IJBEM"
+  details: "Vol. 23(1), pp. 4/1-5"
+  year: 2021
+  type: "journal"
+  url: "https://www.ijbem.org/volume23/number1/04.pdf"
+  image: "images/papers/ijbem2021.webp"
+  takeaway: "Learns a full-structure noise covariance jointly with brain sources, using sparse Bayesian learning."
+  links:
+    - label: "Paper"
+      url: "https://www.ijbem.org/volume23/number1/04.pdf"
 
 - title: "Joint hierarchical Bayesian learning of full-structure noise for brain source imaging"
   authors: "<strong>A. Hashemi</strong>, C. Cai, K.-R. Müller, S. S. Nagarajan, S. Haufe"
