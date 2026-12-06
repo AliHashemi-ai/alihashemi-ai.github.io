@@ -109,14 +109,16 @@
   authors: "M. Morik, <strong>A. Hashemi</strong>, K.-R. Müller, S. Haufe, S. Nakajima"
   venue: "IEEE Transactions on Medical Imaging"
   venueShort: "IEEE TMI"
-  details: ""
-  year: 2025
+  details: "Vol. 45(1), pp. 231-242"
+  year: 2026
   type: "journal"
-  url: "https://arxiv.org/abs/2411.00143"
+  url: "https://doi.org/10.1109/TMI.2025.3594724"
   image: "images/papers/2411.00143.webp"
   takeaway: "Initializes 3D neural networks with physics-based solutions to localize brain activity more accurately."
   links:
     - label: "Paper"
+      url: "https://doi.org/10.1109/TMI.2025.3594724"
+    - label: "Preprint"
       url: "https://arxiv.org/abs/2411.00143"
     - label: "PDF"
       url: "https://arxiv.org/pdf/2411.00143"
@@ -134,6 +136,8 @@
   links:
     - label: "Paper"
       url: "https://doi.org/10.3389/fnhum.2025.1386275"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2023.03.19.533348"
 
 - title: "Joint learning of full-structure noise in hierarchical Bayesian regression models"
   authors: "<strong>A. Hashemi</strong>, C. Cai, Y. Gao, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
@@ -148,6 +152,8 @@
   links:
     - label: "Paper"
       url: "https://doi.org/10.1109/TMI.2022.3224085"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2021.11.28.470264"
 
 - title: "Bayesian adaptive beamformer for robust electromagnetic brain imaging of correlated sources in high spatial resolution"
   authors: "C. Cai, Y. Long, S. Ghosh, <strong>A. Hashemi</strong>, Y. Gao, M. Diwakar, S. Haufe, K. Sekihara, W. Wu, S. S. Nagarajan"
@@ -177,6 +183,22 @@
     - label: "Paper"
       url: "https://doi.org/10.1109/TMI.2022.3218074"
 
+- title: "Bayesian Inference for Brain Source Imaging with Joint Estimation of Structured Low-Rank Noise"
+  authors: "S. Ghosh, C. Cai, Y. Gao, <strong>A. Hashemi</strong>, S. Haufe, K. Sekihara, A. Raj, S. S. Nagarajan"
+  venue: "IEEE International Symposium on Biomedical Imaging (ISBI)"
+  venueShort: "ISBI"
+  details: "pp. 1-5"
+  year: 2023
+  type: "conference"
+  url: "https://doi.org/10.1109/ISBI53787.2023.10230330"
+  image: "images/papers/isbi2023.webp"
+  takeaway: "Jointly estimates sparse brain source activity and structured low-rank sensor noise, without a separate baseline recording."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1109/ISBI53787.2023.10230330"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2023.03.19.533348"
+
 - title: "Empirical Bayesian localization of event-related time-frequency neural activity dynamics"
   authors: "C. Cai, L. Hinkley, Y. Gao, <strong>A. Hashemi</strong>, S. Haufe, K. Sekihara, S. S. Nagarajan"
   venue: "NeuroImage"
@@ -184,8 +206,12 @@
   details: "Vol. 258, 119369"
   year: 2022
   type: "journal"
+  url: "https://doi.org/10.1016/j.neuroimage.2022.119369"
   image: "images/papers/ni2022.webp"
   takeaway: "Empirical Bayes localization of event-related time-frequency brain activity."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1016/j.neuroimage.2022.119369"
 
 - title: "Advances in hierarchical Bayesian learning with applications to neuroimaging"
   authors: "<strong>A. Hashemi</strong>"
@@ -232,6 +258,8 @@
   links:
     - label: "Paper"
       url: "https://doi.org/10.1016/j.neuroimage.2021.118309"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2020.08.10.243774"
 
 - title: "Robust estimation of noise for electromagnetic brain imaging with the Champagne algorithm"
   authors: "C. Cai, <strong>A. Hashemi</strong>, M. Diwakar, S. Haufe, K. Sekihara, S. S. Nagarajan"
@@ -246,6 +274,8 @@
   links:
     - label: "Paper"
       url: "https://doi.org/10.1016/j.neuroimage.2020.117411"
+    - label: "Preprint"
+      url: "https://doi.org/10.1101/2020.08.07.241943"
 
 - title: "Joint hierarchical Bayesian learning of full-structure noise for brain source imaging"
   authors: "<strong>A. Hashemi</strong>, C. Cai, K.-R. Müller, S. S. Nagarajan, S. Haufe"
@@ -257,12 +287,60 @@
   image: "images/papers/medneurips2020.webp"
   takeaway: "Joint learning of full-structure sensor noise for brain source imaging."
 
+- title: "Improving EEG Source Localization Through Spatio-Temporal Sparse Bayesian Learning"
+  authors: "<strong>A. Hashemi</strong>, S. Haufe"
+  venue: "European Signal Processing Conference (EUSIPCO)"
+  venueShort: "EUSIPCO"
+  details: "pp. 1935-1939"
+  year: 2018
+  type: "conference"
+  url: "https://doi.org/10.23919/EUSIPCO.2018.8553004"
+  image: "images/papers/eusipco2018a.webp"
+  takeaway: "Extends the Champagne algorithm so EEG source localization is more robust to strong noise and correlated measurements."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.23919/EUSIPCO.2018.8553004"
+
+- title: "Approximate Recovery of Initial Point-like and Instantaneous Sources from Coarsely Sampled Thermal Fields via Infinite-Dimensional Compressed Sensing"
+  authors: "A. Flinth, <strong>A. Hashemi</strong>"
+  venue: "European Signal Processing Conference (EUSIPCO)"
+  venueShort: "EUSIPCO"
+  details: "pp. 1720-1724"
+  year: 2018
+  type: "conference"
+  url: "https://doi.org/10.23919/EUSIPCO.2018.8552939"
+  image: "images/papers/eusipco2018b.webp"
+  takeaway: "Recovers the positions of initial, point-like heat sources from coarsely sampled thermal fields using infinite-dimensional compressed sensing."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.23919/EUSIPCO.2018.8552939"
+    - label: "Preprint"
+      url: "https://arxiv.org/abs/1710.02016"
+
 - title: "Compressed sensing: From theory to praxis"
-  authors: "<strong>A. Hashemi</strong>, A. Flinth, G. Kutyniok"
+  authors: "A. Flinth, <strong>A. Hashemi</strong>, G. Kutyniok"
   venue: "In C. Chen (Ed.), Compressive Sensing of Earth Observations, CRC Press"
   venueShort: "Book Chapter"
   details: "pp. 1-32"
   year: 2017
   type: "book"
+  url: "https://doi.org/10.1201/9781315154626-1"
   image: "images/papers/book2017.webp"
   takeaway: "A tutorial chapter on compressed sensing, from theory to practice, for Earth observation."
+  links:
+    - label: "Chapter"
+      url: "https://doi.org/10.1201/9781315154626-1"
+
+- title: "Efficient Environmental Temperature Monitoring Using Compressed Sensing"
+  authors: "<strong>A. Hashemi</strong>, M. Rostami, N.-M. Cheung"
+  venue: "Data Compression Conference (DCC)"
+  venueShort: "DCC"
+  details: "p. 602"
+  year: 2016
+  type: "conference"
+  url: "https://doi.org/10.1109/DCC.2016.100"
+  image: "images/papers/dcc2016.webp"
+  takeaway: "Uses compressed sensing, and the structure of the heat equation, to reconstruct temperature fields from wireless sensor networks."
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1109/DCC.2016.100"
