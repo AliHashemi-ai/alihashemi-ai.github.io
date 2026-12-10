@@ -287,7 +287,7 @@
   year: 2022
   type: "thesis"
   url: "https://doi.org/10.14279/depositonce-18490"
-  image: "images/papers/thesis2022.webp"
+  image: "images/papers/phd2022-cover.webp"
   takeaway: "Hierarchical Bayesian learning methods for neuroimaging source localization, completed with Distinction (summa cum laude)."
   links:
     - label: "Thesis"
@@ -305,7 +305,7 @@
   highlight: true
   homeOrder: 1
   url: "https://nips.cc/virtual/2021/poster/26345"
-  image: "images/papers/neurips2021.webp"
+  image: "images/papers/neurips2021-talk.webp"
   takeaway: "A fast hierarchical Bayesian inference algorithm for spatio-temporal regression in neuroimaging."
   links:
     - label: "Paper"
@@ -366,7 +366,7 @@
   details: ""
   year: 2020
   type: "workshop"
-  image: "images/papers/medneurips2020.webp"
+  image: "images/papers/medneurips2020-talk.webp"
   takeaway: "Joint learning of full-structure sensor noise for brain source imaging."
   links:
     - label: "Video"
