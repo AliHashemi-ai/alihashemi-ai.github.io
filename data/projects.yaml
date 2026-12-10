@@ -23,7 +23,7 @@ featured:
     org: "Multiverse Computing"
     period: "2026"
     metric: "Public post and interactive demo"
-    description: "Lead the evaluation part of one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
+    description: "Leading frontier model evaluation and AI evals in one system for data preparation, training and evaluation in LLM research, where every result traces back to its checkpoint, configuration and data. Coding agents do much of the repeated work while researchers make the calls."
     tags: ["LLM Research", "Evaluation", "Agentic Workflows"]
     links:
       - label: "Try the interactive demo"
