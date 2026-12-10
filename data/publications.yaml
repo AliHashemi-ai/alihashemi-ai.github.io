@@ -310,6 +310,8 @@
   links:
     - label: "Paper"
       url: "https://nips.cc/virtual/2021/poster/26345"
+    - label: "Video"
+      url: "https://slideslive.com/38967831/efficient-hierarchical-bayesian-inference-for-spatiotemporal-regression-models-in-neuroimaging"
 
 - title: "Unification of sparse Bayesian learning algorithms for electromagnetic brain imaging with the majorization minimization framework"
   authors: "<strong>A. Hashemi</strong>, C. Cai, G. Kutyniok, K.-R. Müller, S. S. Nagarajan, S. Haufe"
@@ -366,6 +368,9 @@
   type: "workshop"
   image: "images/papers/medneurips2020.webp"
   takeaway: "Joint learning of full-structure sensor noise for brain source imaging."
+  links:
+    - label: "Video"
+      url: "https://slideslive.com/38943007/joint-hierarchical-bayesian-learning-of-fullstructure-noise-for-brain-source-imaging"
 
 - title: "Improving EEG Source Localization Through Spatio-Temporal Sparse Bayesian Learning"
   authors: "<strong>A. Hashemi</strong>, S. Haufe"
