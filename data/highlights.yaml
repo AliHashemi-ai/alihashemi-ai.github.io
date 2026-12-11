@@ -3,6 +3,7 @@
 proof:
   - value: "Leading"
     label: "frontier model evaluation and AI evals"
+    oneline: true
   - value: "10+"
     label: "papers, including NeurIPS and IEEE TMI"
   - value: "Ph.D."
