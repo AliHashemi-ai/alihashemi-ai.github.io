@@ -22,6 +22,7 @@
 \usepackage{amsmath,amssymb,fontenc,textcomp}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage{academicons}
+\usepackage{fontawesome5}
 \usepackage[super]{nth}
 \usepackage[unicode, draft=false]{hyperref}
 \usepackage{mdframed}
@@ -113,18 +114,17 @@
     {\large Senior LLM Researcher and Tech Lead at \href{https://multiversecomputing.com/}{Multiverse Computing}\par}
     \vspace{1.6mm}
     {\footnotesize
-    \href{https://www.linkedin.com/in/alihashemi-ai}{\mbox{LinkedIn: alihashemi-ai}}\enspace$|$\enspace
-    \href{https://github.com/AliHashemi-ai}{\mbox{GitHub: alihashemi-ai}}\enspace$|$\enspace
-    \href{https://scholar.google.com/citations?user=rCcFTFgAAAAJ&hl=en}{\mbox{Scholar}}\enspace$|$\enspace
-    \href{mailto:alihashemi.ee@gmail.com}{\mbox{alihashemi.ee@gmail.com}}\enspace$|$\enspace
-    \href{https://alihashemi-ai.github.io}{\mbox{alihashemi-ai.github.io}}\enspace$|$\enspace
-    \href{https://x.com/alihashemi_ai}{\mbox{X: alihashemi\_ai}}\par}
-    \vspace{0.8mm}
-    {\footnotesize German citizen\par}
-    \vspace{3.2mm}
+    \href{https://www.linkedin.com/in/alihashemi-ai}{\faLinkedin}\enspace$|$\enspace
+    \href{https://github.com/AliHashemi-ai}{\faGithub}\enspace$|$\enspace
+    \href{https://scholar.google.com/citations?user=rCcFTFgAAAAJ&hl=en}{\aiGoogleScholar}\enspace$|$\enspace
+    \href{mailto:alihashemi.ee@gmail.com}{\faEnvelope\enspace alihashemi.ee@gmail.com}\enspace$|$\enspace
+    \href{https://alihashemi-ai.github.io}{\faGlobe\enspace alihashemi-ai.github.io}\enspace$|$\enspace
+    \href{https://x.com/alihashemi_ai}{\faTwitter}\enspace$|$\enspace
+    German citizen\par}
+    \vspace{2.4mm}
     {\cvbodysize
     \mbox{I lead LLM evals: benchmarks, LLM-as-judge, rigorous release gates, legal and multilingual evals; \textbf{10+} papers incl.\ NeurIPS.}\\
-    I design agentic coding workflows and work on LLM compression, healing with SFT and distillation, then RL (RLHF, GRPO).\par}
+    I work on agentic coding workflows, LLM compression and RL, and recently started physical AI and VLA training and evaluation.\par}
 }
 \vspace{4mm}
 \nobreak % makes TeX count the space above in \pagetotal
@@ -139,11 +139,11 @@
 \cvsection{EXPERIENCE}
 \jobentry{\orglink{https://multiversecomputing.com/}{Multiverse Computing}}{Senior LLM Researcher and Tech Lead}{Dec 2025 - Present, Spain (Hybrid)}
 \begin{bulletlist}{0.8mm minus 0.4mm}
-    \item \textbf{Frontier model evaluation and AI evals:} Lead evaluation across our \bluelink{https://multiversecomputing.com/model-factory}{model factory}, the system that runs data preparation, training and evaluation for LLM research. Own benchmark and experimental design, release gates and failure analysis with statistical rigor, catching scoring errors before they \mbox{pass as regressions}.
-    \item \textbf{Eval tooling:} Build LLM-as-judge and automated graders, curate legal and multilingual eval and benchmark data, and build eval infra for coding agents and \mbox{on-device models}.
+    \item \textbf{Frontier model evaluation and AI evals:} Lead frontier model evaluation and AI evals in our \bluelink{https://multiversecomputing.com/model-factory\#evaluation}{model factory} and its automatic evaluation infrastructure. Own benchmark design, release gates and failure analysis, and build LLM-as-judge, automated graders, legal and multilingual eval data, and eval infra for coding agents and \mbox{on-device models}.
+    \item \textbf{Physical AI:} Started work on physical AI, focusing on training and evaluation of vision-language-action (VLA) models. Survey robot foundation models and design an evaluation index that compares closed-loop task success with latency, memory and energy \mbox{on edge hardware}.
     \item \textbf{Agentic coding:} Design and lead multi-agent workflows that separate planning, implementation, review and audit, with quality gates for AI-written code. Contribute to an \mbox{agent harness}.
-    \item \textbf{Training:} Work on pretraining and distributed training of large \mbox{mixture-of-experts} LLMs. Post-training covers SFT, RLHF, DPO, GRPO, \mbox{multi-teacher} distillation and \mbox{model merging}. Collaborated on compression and evaluation for \bluelink{https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605}{\mbox{HyperNova 60B}} and \bluelink{https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16}{\mbox{Pulsar 16B}}. Co-develop \mbox{quantization-aware} healing and PEFT to ship smaller LLMs. Deliver \mbox{customer-facing work}.
-    \skill{LLM Evaluation, LLM-as-judge, Agentic Coding, SFT, Pretraining}
+    \item \textbf{Training:} Work on pretraining and distributed training of large \mbox{mixture-of-experts} LLMs. Post-training covers SFT, RLHF, DPO, GRPO, \mbox{multi-teacher} distillation and \mbox{model merging}. Collaborate on compression and evaluation for \bluelink{https://huggingface.co/MultiverseComputingCAI/Hypernova-60B-2605}{\mbox{HyperNova 60B}} and \bluelink{https://huggingface.co/MultiverseComputingCAI/Pulsar-16B-BF16}{\mbox{Pulsar 16B}}. Co-develop \mbox{quantization-aware} healing and PEFT to ship smaller LLMs. Deliver \mbox{customer-facing work}.
+    \skill{LLM Evaluation, LLM-as-judge, Agentic Coding, SFT, Physical AI, VLA}
 \end{bulletlist}
 \cvgap
 
@@ -182,6 +182,7 @@
 \cvsection{SKILLS}
 \skillgroup{Reading list}{\bluelink{https://github.com/AliHashemi-ai/awesome-llm-engineering}{\mbox{Awesome LLM Engineering}}}
 \skillgroup{Evaluation}{\mbox{LM Evaluation Harness}, EvalScope, \mbox{NeMo Evaluator}, \mbox{NeMo Gym}, frontier models, benchmark design, LLM-as-judge, automated graders, eval data curation, legal and multilingual \mbox{evals and benchmarking}}
+\skillgroup{Physical AI}{VLA models, robot foundation models, closed-loop \mbox{evaluation design}, \mbox{LIBERO-PRO}, MolmoSpaces, RoboLab}
 \skillgroup{Agentic coding}{Multi-agent workflows, agent and eval harnesses, agent skills, \mbox{quality gates}, \mbox{Claude Code}, \mbox{Codex CLI}, OpenCode, pstack}
 \skillgroup{Training}{SFT, RLHF, DPO, GRPO, \mbox{multi-teacher} distillation, \mbox{model merging}, \mbox{quantization-aware} healing, PEFT; pretraining, distributed training (\mbox{multi-node} tensor, pipeline, expert and context parallelism), \mbox{multi-token} prediction, \mbox{long-context} training, memory and throughput tuning, profiling; \mbox{Megatron-LM}, \mbox{Megatron-Bridge}, \mbox{NVIDIA NeMo Framework}, \mbox{NVIDIA Transformer Engine}, Ray}
 \skillgroup{Inference}{vLLM, SGLang, \mbox{TensorRT-LLM}, \mbox{llama.cpp}, \mbox{NVIDIA Triton Inference Server}}
