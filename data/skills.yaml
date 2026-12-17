@@ -11,7 +11,7 @@
 - category: "Inference"
   items: ["vLLM", "NVIDIA Triton Inference Server", "llama.cpp", "SGLang", "TensorRT-LLM", "TensorRT", "Text Generation Inference (TGI)", "ONNX Runtime"]
 - category: "Physical AI"
-  items: ["VLA Models", "Robot Foundation Models", "Closed-loop Evaluation Design", "LIBERO-PRO", "MolmoSpaces", "RoboLab"]
+  items: ["VLA Models", "Robot Foundation Models", "Closed-loop Evaluation Design", "openpi", "VLA Evaluation Harness", "LIBERO-PRO", "MolmoSpaces", "RoboLab"]
 - category: "LLM Evaluation and Agentic Coding"
   items: ["LM Evaluation Harness", "EvalScope", "NeMo Evaluator", "NeMo Gym", "NeMo-Skills", "Inspect", "Harbor", "Agent Evaluation", "Frontier Model Evaluation", "LLM-as-judge", "Automated Graders", "Eval Data Curation", "Legal and Multilingual Evaluation and Benchmarking", "Experimental Design", "Statistical Rigor", "Agentic AI Coding", "Multi-Agent Coding Workflows", "Harness Development", "Agent Skills and Plugins", "Code Quality Gates", "Claude Code", "Codex CLI", "OpenCode", "pstack","LlamaIndex", "LangChain", "Milvus", "Neo4j", "NIM"]
 - category: "Infrastructure and Orchestration"
