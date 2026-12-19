@@ -607,6 +607,7 @@ main { padding: 3rem 0 5rem; }
   background: var(--bg-alt);
 }
 .focus-card:nth-child(even) { border-top-color: var(--accent2); }
+.focus-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .focus-title {
   font-family: var(--sans);
   font-size: 1.02rem;
