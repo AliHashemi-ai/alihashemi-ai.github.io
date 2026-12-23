@@ -48,7 +48,7 @@
   authors: "D. Jansen, R. Rausch, <strong>A. Hashemi</strong>, D. Montero, R. Orús"
   venue: "arXiv preprint"
   venueShort: "arXiv"
-  details: "arXiv:2602.00161"
+  details: "arXiv:2602.00161, in preparation for ICML 2027"
   year: 2026
   type: "preprint"
   cvSelected: true
@@ -92,7 +92,7 @@
   authors: "A. Negi, S. Haufe, A. Gramfort, <strong>A. Hashemi</strong>"
   venue: "IEEE Transactions on Biomedical Engineering"
   venueShort: "IEEE TBME"
-  details: ""
+  details: "pp. 1-11"
   year: 2026
   type: "journal"
   image: "images/papers/tbme2026.webp"
@@ -138,6 +138,19 @@
       url: "https://doi.org/10.3389/fnhum.2025.1386275"
     - label: "Preprint"
       url: "https://doi.org/10.1101/2023.03.19.533348"
+
+- title: "A Framework for Uncertainty Calibration in M/EEG Source Imaging"
+  authors: "I. Huseynov, M. Orabe, <strong>A. Hashemi</strong>, S. S. Nagarajan, S. Haufe"
+  venue: "Brain Quantum Imaging Conference, Physikalisch-Technische Bundesanstalt (PTB), Berlin"
+  venueShort: "Brain Quantum Imaging"
+  details: "p. 22"
+  year: 2025
+  type: "conference"
+  url: "https://conferences.ptb.de/event/15/book-of-abstracts.pdf"
+  takeaway: "A simulation framework to check and recalibrate the uncertainty estimates of Bayesian M/EEG source imaging."
+  links:
+    - label: "Book of Abstracts"
+      url: "https://conferences.ptb.de/event/15/book-of-abstracts.pdf"
 
 - title: "Joint learning of full-structure noise in hierarchical Bayesian regression models"
   authors: "<strong>A. Hashemi</strong>, C. Cai, Y. Gao, S. Ghosh, K.-R. Müller, S. S. Nagarajan, S. Haufe"
